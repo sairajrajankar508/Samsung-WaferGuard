@@ -1,0 +1,76 @@
+channels:
+  RF_FWD_PWR_W:
+    secom_column: s020
+    setpoint: 1500.0
+    sigma: 6.0
+    secom_missing_fraction: 0.0
+  RF_REFL_PWR_W:
+    secom_column: s086
+    setpoint: 20.0
+    sigma: 1.5
+    secom_missing_fraction: 0.0
+  CHMBR_PRESS_mTorr:
+    secom_column: s087
+    setpoint: 45.0
+    sigma: 0.4
+    secom_missing_fraction: 0.0
+  THROTTLE_VALVE_POS_pct:
+    secom_column: s088
+    setpoint: 38.0
+    sigma: 0.8
+    secom_missing_fraction: 0.0
+  ESC_TEMP_C:
+    secom_column: s113
+    setpoint: 60.0
+    sigma: 0.3
+    secom_missing_fraction: 0.0
+  HE_BACKSIDE_PRESS_Torr:
+    secom_column: s115
+    setpoint: 10.0
+    sigma: 0.15
+    secom_missing_fraction: 0.0
+  GAS_CF4_sccm:
+    secom_column: s117
+    setpoint: 80.0
+    sigma: 0.6
+    secom_missing_fraction: 0.0
+  GAS_O2_sccm:
+    secom_column: s119
+    setpoint: 20.0
+    sigma: 0.3
+    secom_missing_fraction: 0.0
+  SHOWERHEAD_TEMP_C:
+    secom_column: s120
+    setpoint: 180.0
+    sigma: 0.5
+    secom_missing_fraction: 0.0
+  HOTPLATE_Z1_C:
+    secom_column: s156
+    setpoint: 110.0
+    sigma: 0.07
+    secom_missing_fraction: 0.0
+  HOTPLATE_Z2_C:
+    secom_column: s221
+    setpoint: 110.0
+    sigma: 0.07
+    secom_missing_fraction: 0.0
+  HOTPLATE_Z3_C:
+    secom_column: s223
+    setpoint: 110.0
+    sigma: 0.07
+    secom_missing_fraction: 0.0
+  CMP_DOWNFORCE_psi:
+    secom_column: s248
+    setpoint: 3.0
+    sigma: 0.05
+    secom_missing_fraction: 0.0
+  CMP_PAD_TEMP_C:
+    secom_column: s250
+    setpoint: 45.0
+    sigma: 0.6
+    secom_missing_fraction: 0.0
+  ROBOT_ARM_VIB_g:
+    secom_column: s252
+    setpoint: 0.12
+    sigma: 0.01
+    secom_missing_fraction: 0.0

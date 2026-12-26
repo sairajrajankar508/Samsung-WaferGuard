@@ -1,0 +1,19 @@
+{
+  "vision_single_ms_p50": 31.48939999664435,
+  "vision_single_ms_p95": 49.106624992418794,
+  "batch_ms_p50": 2739.390499991714,
+  "batch_ms_p95": 3291.4292799890973,
+  "batch_size": 256,
+  "cohort_ms_p50": 35.84645000228193,
+  "cohort_ms_p95": 44.71488500785199,
+  "rag_ms_p50": 26.830900002096314,
+  "rag_ms_p95": 36.32020999211817,
+  "load_20_investigations_p95_s": 24.952211845005515,
+  "polar_wafers": 172950,
+  "polar_single_s": 250.59503050000058,
+  "polar_pool_s": 143.2966099000041,
+  "polar_speedup": 1.748785478420403,
+  "stream_wafers": 20000,
+  "stream_seconds": 192.16959780000616,
+  "stream_peak_rss_mb": 424.198144
+}

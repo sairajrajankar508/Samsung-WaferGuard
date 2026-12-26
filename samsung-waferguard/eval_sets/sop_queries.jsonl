@@ -1,0 +1,50 @@
+{"query": "edge ring after poly etch RF instability", "signature": "Edge-Ring"}
+{"query": "full ring of bad dies at the rim", "signature": "Edge-Ring"}
+{"query": "focus ring worn out, outer dies failing all around", "signature": "Edge-Ring"}
+{"query": "forward power noisy and high RF hours, edge dies fail", "signature": "Edge-Ring"}
+{"query": "how to check focus ring wear", "signature": "Edge-Ring"}
+{"query": "rim failures on many wafers after etch", "signature": "Edge-Ring"}
+{"query": "edge etch rate non-uniformity limit", "signature": "Edge-Ring"}
+{"query": "outer band failures plasma etcher", "signature": "Edge-Ring"}
+{"query": "what action for edge ring excursion", "signature": "Edge-Ring"}
+{"query": "partial arc of failures on one side of the edge", "signature": "Edge-Loc"}
+{"query": "one-sided edge cluster etch", "signature": "Edge-Loc"}
+{"query": "focus ring seating problem", "signature": "Edge-Loc"}
+{"query": "localised edge loss with reflected power drift", "signature": "Edge-Loc"}
+{"query": "crescent shaped failing region at rim", "signature": "Edge-Loc"}
+{"query": "uneven ring erosion symptoms", "signature": "Edge-Loc"}
+{"query": "edge arc defect containment", "signature": "Edge-Loc"}
+{"query": "reflected RF power rising edge arc", "signature": "Edge-Loc"}
+{"query": "failing blob in wafer centre", "signature": "Center"}
+{"query": "showerhead temperature drifting CVD", "signature": "Center"}
+{"query": "middle of wafer dies fail after deposition", "signature": "Center"}
+{"query": "pressure step after PM and centre fail", "signature": "Center"}
+{"query": "centre uniformity problem thermal", "signature": "Center"}
+{"query": "when to inspect the showerhead", "signature": "Center"}
+{"query": "central spot defect containment", "signature": "Center"}
+{"query": "CVD chamber heat issue centre dies", "signature": "Center"}
+{"query": "ring at mid radius not at edge", "signature": "Donut"}
+{"query": "bake plate zone temperature mismatch", "signature": "Donut"}
+{"query": "hotplate middle zone reading high", "signature": "Donut"}
+{"query": "donut pattern after lithography", "signature": "Donut"}
+{"query": "annular failures litho bake", "signature": "Donut"}
+{"query": "plate calibration limit zone delta", "signature": "Donut"}
+{"query": "doughnut shaped defect action", "signature": "Donut"}
+{"query": "mid radius annulus lithography track", "signature": "Donut"}
+{"query": "thin line of failing dies", "signature": "Scratch"}
+{"query": "polishing head downforce spikes", "signature": "Scratch"}
+{"query": "wafer handling robot vibration", "signature": "Scratch"}
+{"query": "linear defect after CMP", "signature": "Scratch"}
+{"query": "streak across the wafer", "signature": "Scratch"}
+{"query": "retaining ring inspection for scratches", "signature": "Scratch"}
+{"query": "end effector shaking damages wafers", "signature": "Scratch"}
+{"query": "scratch excursion containment", "signature": "Scratch"}
+{"query": "small local cluster of bad dies", "signature": "Loc"}
+{"query": "particles after preventive maintenance", "signature": "Loc"}
+{"query": "poor seasoning pressure spikes", "signature": "Loc"}
+{"query": "cluster failures right after dry clean", "signature": "Loc"}
+{"query": "particle burst within hours of PM", "signature": "Loc"}
+{"query": "repeat seasoning procedure when", "signature": "Loc"}
+{"query": "isolated patch of failing dies chamber restart", "signature": "Loc"}
+{"query": "post PM particle control", "signature": "Loc"}
+{"query": "local defect pressure excursion", "signature": "Loc"}

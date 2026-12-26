@@ -1,0 +1,15 @@
+epochs: 8
+batch_size: 64
+lr: 0.001
+weight_decay: 0.01
+gamma: 2.0
+lambda_recon: 1.0
+lambda_severity: 5.0
+attention: true
+augment: true
+samples_per_epoch: 12800
+sampler_power: 0.5
+width: 32
+patience: 4
+train_fraction: 1.0
+init_from: models/v1/model.pt

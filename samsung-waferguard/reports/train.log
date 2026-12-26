@@ -1,0 +1,25 @@
+2026-12-25 13:56:58 [info     ] epoch                          epoch=1.0 seconds=641.7237 train_loss=0.2053 val_cwr=0.8291 val_false_alarm=0.1498 val_macro_f1=0.6281 val_mse=0.0395
+2026-12-25 14:07:05 [info     ] epoch                          epoch=2.0 seconds=606.6723 train_loss=0.2524 val_cwr=0.8741 val_false_alarm=0.08 val_macro_f1=0.7107 val_mse=0.0325
+2026-12-25 14:15:48 [info     ] epoch                          epoch=3.0 seconds=522.6651 train_loss=0.2211 val_cwr=0.8539 val_false_alarm=0.2538 val_macro_f1=0.6081 val_mse=0.0313
+2026-12-25 14:24:49 [info     ] epoch                          epoch=4.0 seconds=540.4821 train_loss=0.2024 val_cwr=0.8885 val_false_alarm=0.1185 val_macro_f1=0.6802 val_mse=0.0286
+2026-12-25 14:33:53 [info     ] epoch                          epoch=5.0 seconds=543.7187 train_loss=0.1825 val_cwr=0.9111 val_false_alarm=0.059 val_macro_f1=0.7365 val_mse=0.026
+2026-12-25 14:44:57 [info     ] epoch                          epoch=6.0 seconds=663.0879 train_loss=0.1621 val_cwr=0.8987 val_false_alarm=0.053 val_macro_f1=0.7663 val_mse=0.0249
+2026-12-25 14:56:05 [info     ] epoch                          epoch=7.0 seconds=668.2913 train_loss=0.1519 val_cwr=0.9156 val_false_alarm=0.0632 val_macro_f1=0.7591 val_mse=0.0246
+2026-12-25 15:06:55 [info     ] epoch                          epoch=8.0 seconds=649.9284 train_loss=0.1561 val_cwr=0.9149 val_false_alarm=0.0627 val_macro_f1=0.7591 val_mse=0.0242
+{
+  "version": "v2",
+  "val": {
+    "macro_f1": 0.8348624336250369,
+    "cwr": 0.8453168285949211,
+    "false_alarm_rate": 0.007273053784681682,
+    "recall": {
+      "Center": 0.893719806763285,
+      "Donut": 0.9418604651162791,
+      "Edge-Loc": 0.6575,
+      "Edge-Ring": 0.9630872483221476,
+      "Loc": 0.6939571150097466,
+      "Scratch": 0.7745664739884393,
+      "none": 0.9927269462153183
+    }
+  }
+}

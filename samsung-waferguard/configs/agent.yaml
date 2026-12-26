@@ -1,0 +1,6 @@
+# Documentation of the fixed policy. Gates live in code on purpose so that no runtime input can
+# loosen them; see waferguard/agent/gates.py.
+max_loops: 4
+cohort_window_h: 4
+refute_if: "lift <= 1.2 or drift_z < 3"
+hold_requires: "cohort yield delta <= -2 pts and drift_z >= 3"

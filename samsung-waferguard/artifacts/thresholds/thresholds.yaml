@@ -1,0 +1,7 @@
+model_version: v2
+none_logit_bias: 1.75
+novelty_fdr_q: 0.05
+recon_mse:
+  p98: 0.0651525458693504
+  p99: 0.07828511014580725
+  p99.5: 0.09128493472933749

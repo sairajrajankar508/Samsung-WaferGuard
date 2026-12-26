@@ -1,0 +1,11 @@
+split          test   train    val  zero_day
+failure_type                                
+Center          587    3086    621         0
+Donut            73     396     86         0
+Edge-Loc        779    3610    800         0
+Edge-Ring      1278    6614   1788         0
+Loc             540    2540    513         0
+Near-full         0       0      0       149
+Random            0       0      0       866
+Scratch         183     837    173         0
+none          22204  102953  22274         0

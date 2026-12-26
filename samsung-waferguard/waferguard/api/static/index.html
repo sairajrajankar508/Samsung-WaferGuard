@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>WaferGuard triage</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+ body{font:14px system-ui,sans-serif;margin:0;background:#f5f7fa;color:#1c2430}
+ header{background:#1428a0;color:#fff;padding:14px 24px;font-size:18px}
+ main{max-width:1100px;margin:auto;padding:20px}
+ section{background:#fff;border:1px solid #dde3ea;border-radius:8px;padding:16px;margin-bottom:16px}
+ input,button{font:inherit;padding:7px 10px;border:1px solid #c5ced9;border-radius:6px}
+ button{background:#1428a0;color:#fff;cursor:pointer;border:0}
+ button.alt{background:#8a2b2b}
+ #maps{display:flex;flex-wrap:wrap;gap:8px}
+ figure{margin:0;text-align:center;font-size:11px}
+ canvas{image-rendering:pixelated;width:150px;height:150px}
+ pre{white-space:pre-wrap;background:#f0f3f7;padding:10px;border-radius:6px}
+ .step b{display:inline-block;width:120px;color:#1428a0}
+</style></head><body>
+<header>WaferGuard &mdash; excursion triage</header>
+<main>
+<section>
+ <label>Lot ID <input id="lot" placeholder="lot12345"></label>
+ <button id="go">Investigate</button> <span id="status"></span>
+ <p>Green = passing die, yellow = failing die, red glow = where the model looked (Grad-CAM).
+    Sample lot IDs are in <code>eval_sets/investigations.jsonl</code>.</p>
+</section>
+<section><h3>Wafer maps</h3><div id="maps">&mdash;</div></section>
+<section><h3>Investigation trace</h3><div id="trace">&mdash;</div></section>
+<section><h3>8D dossier</h3><pre id="dossier">&mdash;</pre>
+ <p>A human engineer decides. Get a token with
+ <code>python -m waferguard.cli token --case-id ... --engineer-id ...</code></p>
+ <input id="eng" placeholder="engineer id"> <input id="tok" placeholder="approval token" size="50">
+ <button id="ok">Approve</button> <button id="no" class="alt">Reject</button>
+</section>
+</main>
+<script>
+const $ = id => document.getElementById(id);
+let caseId = null;
+const el = (tag, text) => { const e = document.createElement(tag); e.textContent = text; return e; };
+async function call(url, body) {
+  const r = await fetch(url, body ? {method:"POST", headers:{"content-type":"application/json"},
+                                     body: JSON.stringify(body)} : undefined);
+  const data = await r.json();
+  if (!r.ok) throw new Error(data.detail ? JSON.stringify(data.detail) : r.status);
+  return data;
+}
+async function drawWafer(id) {
+  const {die, heat} = await call("/v1/wafers/" + encodeURIComponent(id));
+  const c = document.createElement("canvas"); c.width = c.height = 64;
+  const g = c.getContext("2d"), img = g.createImageData(64, 64);
+  for (let i = 0; i < 64; i++) for (let j = 0; j < 64; j++) {
+    const p = (i * 64 + j) * 4;
+    let rgb = die[i][j] === 2 ? [240,200,0] : die[i][j] === 1 ? [40,140,90] : [235,238,242];
+    if (die[i][j]) { const h = heat[i][j] * 0.6; rgb = rgb.map((v, k) => v*(1-h) + [220,20,20][k]*h); }
+    img.data.set([...rgb, 255], p);
+  }
+  g.putImageData(img, 0, 0);
+  const f = document.createElement("figure"); f.append(c, el("figcaption", id)); $("maps").append(f);
+}
+async function refresh() {
+  const v = await call("/v1/excursions/" + caseId);
+  $("status").textContent = caseId + " : " + v.status +
+    (v.time_to_triage_s != null ? " (" + v.time_to_triage_s + " s)" : "") + " " + v.error;
+  $("dossier").textContent = v.dossier ? JSON.stringify(v.dossier, null, 2) : "no dossier";
+  return v;
+}
+$("go").onclick = async () => {
+  try {
+    $("trace").textContent = ""; $("maps").textContent = ""; $("dossier").textContent = "working...";
+    const r = await call("/v1/excursions", {lot_id: $("lot").value.trim()});
+    caseId = r.case_id;
+    const v = await refresh();
+    v.wafer_ids.forEach(id => drawWafer(id));
+    const stream = new EventSource(r.stream_url);
+    stream.addEventListener("step", e => {
+      const s = JSON.parse(e.data), d = document.createElement("div"); d.className = "step";
+      d.append(el("b", s.step), el("span", s.detail)); $("trace").append(d);
+    });
+    stream.addEventListener("done", () => { stream.close(); refresh(); });
+  } catch (err) { $("status").textContent = err.message; }
+};
+for (const [btn, what] of [["ok","approve"],["no","reject"]]) $(btn).onclick = async () => {
+  try {
+    await call(`/v1/dossiers/${caseId}/${what}`,
+               {engineer_id: $("eng").value.trim(), token: $("tok").value.trim()});
+    await refresh();
+  } catch (err) { $("status").textContent = err.message; }
+};
+</script></body></html>

@@ -1,0 +1,1996 @@
+[
+ {
+  "doc_id": "SOP-ETCH-114",
+  "doc_type": "SOP",
+  "module": "ETCH",
+  "title": "Focus ring wear and edge uniformity limits",
+  "sections": [
+   {
+    "section_id": "SOP-ETCH-114.1",
+    "text": "Focus ring wear and edge uniformity limits. Scope: ETCH chambers. Signature Edge-Ring: a continuous ring of failing dies at the wafer edge. Typical cause: worn focus ring.",
+    "signatures": [
+     "Edge-Ring"
+    ],
+    "sensors": [
+     "RF_FWD_PWR_W",
+     "RF_REFL_PWR_W",
+     "RF_HOURS"
+    ],
+    "actions": []
+   },
+   {
+    "section_id": "SOP-ETCH-114.2",
+    "text": "Detection for Edge-Ring: compare cohort lots through the same chamber within 4 h against baseline and check RF_FWD_PWR_W, RF_REFL_PWR_W, RF_HOURS.",
+    "signatures": [
+     "Edge-Ring"
+    ],
+    "sensors": [
+     "RF_FWD_PWR_W",
+     "RF_REFL_PWR_W",
+     "RF_HOURS"
+    ],
+    "actions": []
+   },
+   {
+    "section_id": "SOP-ETCH-114.3",
+    "text": "If edge etch-rate non-uniformity exceeds 4% or RF forward power std over 15 min exceeds 1.5% of setpoint, inspect the focus ring.",
+    "signatures": [
+     "Edge-Ring"
+    ],
+    "sensors": [
+     "RF_FWD_PWR_W",
+     "RF_REFL_PWR_W",
+     "RF_HOURS"
+    ],
+    "actions": [
+     "DRY_CLEAN",
+     "INSPECT_FOCUS_RING"
+    ]
+   },
+   {
+    "section_id": "SOP-ETCH-114.4",
+    "text": "Containment for Edge-Ring: hold queued lots only with two independent pieces of evidence; then DRY_CLEAN, INSPECT_FOCUS_RING.",
+    "signatures": [
+     "Edge-Ring"
+    ],
+    "sensors": [
+     "RF_FWD_PWR_W",
+     "RF_REFL_PWR_W",
+     "RF_HOURS"
+    ],
+    "actions": [
+     "DRY_CLEAN",
+     "INSPECT_FOCUS_RING"
+    ]
+   }
+  ],
+  "related_8d": [
+   "8D-2025-0317",
+   "8D-2025-0359",
+   "8D-2025-0401"
+  ]
+ },
+ {
+  "doc_id": "SOP-ETCH-118",
+  "doc_type": "SOP",
+  "module": "ETCH",
+  "title": "Arc-shaped edge loss and focus ring seating",
+  "sections": [
+   {
+    "section_id": "SOP-ETCH-118.1",
+    "text": "Arc-shaped edge loss and focus ring seating. Scope: ETCH chambers. Signature Edge-Loc: a localised arc of failing dies at the wafer edge. Typical cause: uneven focus ring erosion.",
+    "signatures": [
+     "Edge-Loc"
+    ],
+    "sensors": [
+     "RF_FWD_PWR_W",
+     "RF_REFL_PWR_W",
+     "RF_HOURS"
+    ],
+    "actions": []
+   },
+   {
+    "section_id": "SOP-ETCH-118.2",
+    "text": "Detection for Edge-Loc: compare cohort lots through the same chamber within 4 h against baseline and check RF_FWD_PWR_W, RF_REFL_PWR_W, RF_HOURS.",
+    "signatures": [
+     "Edge-Loc"
+    ],
+    "sensors": [
+     "RF_FWD_PWR_W",
+     "RF_REFL_PWR_W",
+     "RF_HOURS"
+    ],
+    "actions": []
+   },
+   {
+    "section_id": "SOP-ETCH-118.3",
+    "text": "If reflected RF power drifts upward while RF forward power is unstable, check focus ring seating and RF_HOURS against the wear limit.",
+    "signatures": [
+     "Edge-Loc"
+    ],
+    "sensors": [
+     "RF_FWD_PWR_W",
+     "RF_REFL_PWR_W",
+     "RF_HOURS"
+    ],
+    "actions": [
+     "DRY_CLEAN",
+     "INSPECT_FOCUS_RING"
+    ]
+   },
+   {
+    "section_id": "SOP-ETCH-118.4",
+    "text": "Containment for Edge-Loc: hold queued lots only with two independent pieces of evidence; then DRY_CLEAN, INSPECT_FOCUS_RING.",
+    "signatures": [
+     "Edge-Loc"
+    ],
+    "sensors": [
+     "RF_FWD_PWR_W",
+     "RF_REFL_PWR_W",
+     "RF_HOURS"
+    ],
+    "actions": [
+     "DRY_CLEAN",
+     "INSPECT_FOCUS_RING"
+    ]
+   }
+  ],
+  "related_8d": [
+   "8D-2025-0324",
+   "8D-2025-0366",
+   "8D-2025-0408"
+  ]
+ },
+ {
+  "doc_id": "SOP-CVD-212",
+  "doc_type": "SOP",
+  "module": "CVD",
+  "title": "Showerhead thermal control and centre uniformity",
+  "sections": [
+   {
+    "section_id": "SOP-CVD-212.1",
+    "text": "Showerhead thermal control and centre uniformity. Scope: CVD chambers. Signature Center: a blob of failing dies at the wafer centre. Typical cause: showerhead temperature drift.",
+    "signatures": [
+     "Center"
+    ],
+    "sensors": [
+     "SHOWERHEAD_TEMP_C",
+     "CHMBR_PRESS_mTorr"
+    ],
+    "actions": []
+   },
+   {
+    "section_id": "SOP-CVD-212.2",
+    "text": "Detection for Center: compare cohort lots through the same chamber within 4 h against baseline and check SHOWERHEAD_TEMP_C, CHMBR_PRESS_mTorr.",
+    "signatures": [
+     "Center"
+    ],
+    "sensors": [
+     "SHOWERHEAD_TEMP_C",
+     "CHMBR_PRESS_mTorr"
+    ],
+    "actions": []
+   },
+   {
+    "section_id": "SOP-CVD-212.3",
+    "text": "If SHOWERHEAD_TEMP_C drifts more than 2 C from setpoint or CHMBR_PRESS_mTorr steps after PM, inspect the showerhead.",
+    "signatures": [
+     "Center"
+    ],
+    "sensors": [
+     "SHOWERHEAD_TEMP_C",
+     "CHMBR_PRESS_mTorr"
+    ],
+    "actions": [
+     "INSPECT_SHOWERHEAD",
+     "DRY_CLEAN"
+    ]
+   },
+   {
+    "section_id": "SOP-CVD-212.4",
+    "text": "Containment for Center: hold queued lots only with two independent pieces of evidence; then INSPECT_SHOWERHEAD, DRY_CLEAN.",
+    "signatures": [
+     "Center"
+    ],
+    "sensors": [
+     "SHOWERHEAD_TEMP_C",
+     "CHMBR_PRESS_mTorr"
+    ],
+    "actions": [
+     "INSPECT_SHOWERHEAD",
+     "DRY_CLEAN"
+    ]
+   }
+  ],
+  "related_8d": [
+   "8D-2025-0331",
+   "8D-2025-0373",
+   "8D-2025-0415"
+  ]
+ },
+ {
+  "doc_id": "SOP-LITHO-311",
+  "doc_type": "SOP",
+  "module": "LITHO",
+  "title": "Bake plate zone matching",
+  "sections": [
+   {
+    "section_id": "SOP-LITHO-311.1",
+    "text": "Bake plate zone matching. Scope: LITHO chambers. Signature Donut: a donut of failing dies at mid radius. Typical cause: bake plate mid-zone temperature offset.",
+    "signatures": [
+     "Donut"
+    ],
+    "sensors": [
+     "HOTPLATE_Z2_C",
+     "HOTPLATE_Z1_C",
+     "HOTPLATE_Z3_C"
+    ],
+    "actions": []
+   },
+   {
+    "section_id": "SOP-LITHO-311.2",
+    "text": "Detection for Donut: compare cohort lots through the same chamber within 4 h against baseline and check HOTPLATE_Z2_C, HOTPLATE_Z1_C, HOTPLATE_Z3_C.",
+    "signatures": [
+     "Donut"
+    ],
+    "sensors": [
+     "HOTPLATE_Z2_C",
+     "HOTPLATE_Z1_C",
+     "HOTPLATE_Z3_C"
+    ],
+    "actions": []
+   },
+   {
+    "section_id": "SOP-LITHO-311.3",
+    "text": "If HOTPLATE_Z2_C deviates from the mean of HOTPLATE_Z1_C and HOTPLATE_Z3_C by more than 0.6 C, stop dispatch to the bake plate and verify calibration.",
+    "signatures": [
+     "Donut"
+    ],
+    "sensors": [
+     "HOTPLATE_Z2_C",
+     "HOTPLATE_Z1_C",
+     "HOTPLATE_Z3_C"
+    ],
+    "actions": [
+     "CHECK_BAKE_PLATE"
+    ]
+   },
+   {
+    "section_id": "SOP-LITHO-311.4",
+    "text": "Containment for Donut: hold queued lots only with two independent pieces of evidence; then CHECK_BAKE_PLATE.",
+    "signatures": [
+     "Donut"
+    ],
+    "sensors": [
+     "HOTPLATE_Z2_C",
+     "HOTPLATE_Z1_C",
+     "HOTPLATE_Z3_C"
+    ],
+    "actions": [
+     "CHECK_BAKE_PLATE"
+    ]
+   }
+  ],
+  "related_8d": [
+   "8D-2025-0338",
+   "8D-2025-0380",
+   "8D-2025-0422"
+  ]
+ },
+ {
+  "doc_id": "SOP-CMP-412",
+  "doc_type": "SOP",
+  "module": "CMP",
+  "title": "Downforce stability and scratch response",
+  "sections": [
+   {
+    "section_id": "SOP-CMP-412.1",
+    "text": "Downforce stability and scratch response. Scope: CMP chambers. Signature Scratch: a thin line of failing dies. Typical cause: downforce spikes or handler vibration.",
+    "signatures": [
+     "Scratch"
+    ],
+    "sensors": [
+     "CMP_DOWNFORCE_psi",
+     "ROBOT_ARM_VIB_g"
+    ],
+    "actions": []
+   },
+   {
+    "section_id": "SOP-CMP-412.2",
+    "text": "Detection for Scratch: compare cohort lots through the same chamber within 4 h against baseline and check CMP_DOWNFORCE_psi, ROBOT_ARM_VIB_g.",
+    "signatures": [
+     "Scratch"
+    ],
+    "sensors": [
+     "CMP_DOWNFORCE_psi",
+     "ROBOT_ARM_VIB_g"
+    ],
+    "actions": []
+   },
+   {
+    "section_id": "SOP-CMP-412.3",
+    "text": "If CMP_DOWNFORCE_psi shows spikes or ROBOT_ARM_VIB_g shows bursts, inspect the polishing head, retaining ring and handler end effector.",
+    "signatures": [
+     "Scratch"
+    ],
+    "sensors": [
+     "CMP_DOWNFORCE_psi",
+     "ROBOT_ARM_VIB_g"
+    ],
+    "actions": [
+     "INSPECT_CMP_HEAD",
+     "INSPECT_HANDLER"
+    ]
+   },
+   {
+    "section_id": "SOP-CMP-412.4",
+    "text": "Containment for Scratch: hold queued lots only with two independent pieces of evidence; then INSPECT_CMP_HEAD, INSPECT_HANDLER.",
+    "signatures": [
+     "Scratch"
+    ],
+    "sensors": [
+     "CMP_DOWNFORCE_psi",
+     "ROBOT_ARM_VIB_g"
+    ],
+    "actions": [
+     "INSPECT_CMP_HEAD",
+     "INSPECT_HANDLER"
+    ]
+   }
+  ],
+  "related_8d": [
+   "8D-2025-0345",
+   "8D-2025-0387",
+   "8D-2025-0429"
+  ]
+ },
+ {
+  "doc_id": "SOP-HANDLING-511",
+  "doc_type": "SOP",
+  "module": "CMP",
+  "title": "Wafer handler vibration limits",
+  "sections": [
+   {
+    "section_id": "SOP-HANDLING-511.1",
+    "text": "Wafer handler vibration limits. Scope: CMP chambers. Signature Scratch: a thin line of failing dies. Typical cause: downforce spikes or handler vibration.",
+    "signatures": [
+     "Scratch"
+    ],
+    "sensors": [
+     "ROBOT_ARM_VIB_g"
+    ],
+    "actions": []
+   },
+   {
+    "section_id": "SOP-HANDLING-511.2",
+    "text": "Detection for Scratch: compare cohort lots through the same chamber within 4 h against baseline and check ROBOT_ARM_VIB_g.",
+    "signatures": [
+     "Scratch"
+    ],
+    "sensors": [
+     "ROBOT_ARM_VIB_g"
+    ],
+    "actions": []
+   },
+   {
+    "section_id": "SOP-HANDLING-511.3",
+    "text": "If CMP_DOWNFORCE_psi shows spikes or ROBOT_ARM_VIB_g shows bursts, inspect the polishing head, retaining ring and handler end effector.",
+    "signatures": [
+     "Scratch"
+    ],
+    "sensors": [
+     "ROBOT_ARM_VIB_g"
+    ],
+    "actions": [
+     "INSPECT_CMP_HEAD",
+     "INSPECT_HANDLER"
+    ]
+   },
+   {
+    "section_id": "SOP-HANDLING-511.4",
+    "text": "Containment for Scratch: hold queued lots only with two independent pieces of evidence; then INSPECT_CMP_HEAD, INSPECT_HANDLER.",
+    "signatures": [
+     "Scratch"
+    ],
+    "sensors": [
+     "ROBOT_ARM_VIB_g"
+    ],
+    "actions": [
+     "INSPECT_CMP_HEAD",
+     "INSPECT_HANDLER"
+    ]
+   }
+  ],
+  "related_8d": []
+ },
+ {
+  "doc_id": "SOP-CVD-216",
+  "doc_type": "SOP",
+  "module": "CVD",
+  "title": "Post-PM seasoning and particle control (CVD)",
+  "sections": [
+   {
+    "section_id": "SOP-CVD-216.1",
+    "text": "Post-PM seasoning and particle control (CVD). Scope: CVD chambers. Signature Loc: a local cluster of failing dies. Typical cause: particle burst from poor seasoning after PM.",
+    "signatures": [
+     "Loc"
+    ],
+    "sensors": [
+     "CHMBR_PRESS_mTorr"
+    ],
+    "actions": []
+   },
+   {
+    "section_id": "SOP-CVD-216.2",
+    "text": "Detection for Loc: compare cohort lots through the same chamber within 4 h against baseline and check CHMBR_PRESS_mTorr.",
+    "signatures": [
+     "Loc"
+    ],
+    "sensors": [
+     "CHMBR_PRESS_mTorr"
+    ],
+    "actions": []
+   },
+   {
+    "section_id": "SOP-CVD-216.3",
+    "text": "If CHMBR_PRESS_mTorr spikes within 6 h of PM end, treat as a particle burst and repeat seasoning.",
+    "signatures": [
+     "Loc"
+    ],
+    "sensors": [
+     "CHMBR_PRESS_mTorr"
+    ],
+    "actions": [
+     "SEASON_CHAMBER",
+     "DRY_CLEAN"
+    ]
+   },
+   {
+    "section_id": "SOP-CVD-216.4",
+    "text": "Containment for Loc: hold queued lots only with two independent pieces of evidence; then SEASON_CHAMBER, DRY_CLEAN.",
+    "signatures": [
+     "Loc"
+    ],
+    "sensors": [
+     "CHMBR_PRESS_mTorr"
+    ],
+    "actions": [
+     "SEASON_CHAMBER",
+     "DRY_CLEAN"
+    ]
+   }
+  ],
+  "related_8d": []
+ },
+ {
+  "doc_id": "SOP-ETCH-121",
+  "doc_type": "SOP",
+  "module": "ETCH",
+  "title": "Post-PM seasoning and particle control (etch)",
+  "sections": [
+   {
+    "section_id": "SOP-ETCH-121.1",
+    "text": "Post-PM seasoning and particle control (etch). Scope: ETCH chambers. Signature Loc: a local cluster of failing dies. Typical cause: particle burst from poor seasoning after PM.",
+    "signatures": [
+     "Loc"
+    ],
+    "sensors": [
+     "CHMBR_PRESS_mTorr"
+    ],
+    "actions": []
+   },
+   {
+    "section_id": "SOP-ETCH-121.2",
+    "text": "Detection for Loc: compare cohort lots through the same chamber within 4 h against baseline and check CHMBR_PRESS_mTorr.",
+    "signatures": [
+     "Loc"
+    ],
+    "sensors": [
+     "CHMBR_PRESS_mTorr"
+    ],
+    "actions": []
+   },
+   {
+    "section_id": "SOP-ETCH-121.3",
+    "text": "If CHMBR_PRESS_mTorr spikes within 6 h of PM end, treat as a particle burst and repeat seasoning.",
+    "signatures": [
+     "Loc"
+    ],
+    "sensors": [
+     "CHMBR_PRESS_mTorr"
+    ],
+    "actions": [
+     "SEASON_CHAMBER",
+     "DRY_CLEAN"
+    ]
+   },
+   {
+    "section_id": "SOP-ETCH-121.4",
+    "text": "Containment for Loc: hold queued lots only with two independent pieces of evidence; then SEASON_CHAMBER, DRY_CLEAN.",
+    "signatures": [
+     "Loc"
+    ],
+    "sensors": [
+     "CHMBR_PRESS_mTorr"
+    ],
+    "actions": [
+     "SEASON_CHAMBER",
+     "DRY_CLEAN"
+    ]
+   }
+  ],
+  "related_8d": [
+   "8D-2025-0352",
+   "8D-2025-0394",
+   "8D-2025-0436"
+  ]
+ },
+ {
+  "doc_id": "SOP-ETCH-130",
+  "doc_type": "SOP",
+  "module": "ETCH",
+  "title": "ETCH Daily qualification checks",
+  "sections": [
+   {
+    "section_id": "SOP-ETCH-130.1",
+    "text": "ETCH daily qualification checks. Run the monitor wafer and record results before release.",
+    "signatures": [],
+    "sensors": [],
+    "actions": []
+   }
+  ],
+  "related_8d": []
+ },
+ {
+  "doc_id": "SOP-ETCH-131",
+  "doc_type": "SOP",
+  "module": "ETCH",
+  "title": "ETCH Preventive maintenance intervals",
+  "sections": [
+   {
+    "section_id": "SOP-ETCH-131.1",
+    "text": "ETCH preventive maintenance intervals. Wet clean every 300-450 RF hours and dry clean every 40-60 h. Record replaced parts and the chamber restart time.",
+    "signatures": [],
+    "sensors": [],
+    "actions": []
+   }
+  ],
+  "related_8d": []
+ },
+ {
+  "doc_id": "SOP-ETCH-132",
+  "doc_type": "SOP",
+  "module": "ETCH",
+  "title": "ETCH Lot hold and release rules",
+  "sections": [
+   {
+    "section_id": "SOP-ETCH-132.1",
+    "text": "ETCH lot hold and release rules. A lot hold needs both a cohort yield loss and a sensor drift on the same chamber, and the approval of an engineer.",
+    "signatures": [],
+    "sensors": [],
+    "actions": []
+   }
+  ],
+  "related_8d": []
+ },
+ {
+  "doc_id": "SOP-ETCH-133",
+  "doc_type": "SOP",
+  "module": "ETCH",
+  "title": "ETCH Sensor data quality",
+  "sections": [
+   {
+    "section_id": "SOP-ETCH-133.1",
+    "text": "ETCH sensor data quality. Gaps longer than 30 s are reported as missing and never filled with zero. Check tool clock offset against MES weekly.",
+    "signatures": [],
+    "sensors": [],
+    "actions": []
+   }
+  ],
+  "related_8d": []
+ },
+ {
+  "doc_id": "SOP-ETCH-134",
+  "doc_type": "SOP",
+  "module": "ETCH",
+  "title": "ETCH Restart after abort",
+  "sections": [
+   {
+    "section_id": "SOP-ETCH-134.1",
+    "text": "ETCH restart after abort. After an aborted run, inspect the chamber and run a seasoning recipe before production.",
+    "signatures": [],
+    "sensors": [],
+    "actions": []
+   }
+  ],
+  "related_8d": []
+ },
+ {
+  "doc_id": "SOP-ETCH-135",
+  "doc_type": "SOP",
+  "module": "ETCH",
+  "title": "ETCH Consumable life tracking",
+  "sections": [
+   {
+    "section_id": "SOP-ETCH-135.1",
+    "text": "ETCH consumable life tracking. Track pad, ring and showerhead life and replace before the rated limit.",
+    "signatures": [],
+    "sensors": [],
+    "actions": []
+   }
+  ],
+  "related_8d": []
+ },
+ {
+  "doc_id": "SOP-CVD-230",
+  "doc_type": "SOP",
+  "module": "CVD",
+  "title": "CVD Daily qualification checks",
+  "sections": [
+   {
+    "section_id": "SOP-CVD-230.1",
+    "text": "CVD daily qualification checks. Run the monitor wafer and record results before release.",
+    "signatures": [],
+    "sensors": [],
+    "actions": []
+   }
+  ],
+  "related_8d": []
+ },
+ {
+  "doc_id": "SOP-CVD-231",
+  "doc_type": "SOP",
+  "module": "CVD",
+  "title": "CVD Preventive maintenance intervals",
+  "sections": [
+   {
+    "section_id": "SOP-CVD-231.1",
+    "text": "CVD preventive maintenance intervals. Wet clean every 300-450 RF hours and dry clean every 40-60 h. Record replaced parts and the chamber restart time.",
+    "signatures": [],
+    "sensors": [],
+    "actions": []
+   }
+  ],
+  "related_8d": []
+ },
+ {
+  "doc_id": "SOP-CVD-232",
+  "doc_type": "SOP",
+  "module": "CVD",
+  "title": "CVD Lot hold and release rules",
+  "sections": [
+   {
+    "section_id": "SOP-CVD-232.1",
+    "text": "CVD lot hold and release rules. A lot hold needs both a cohort yield loss and a sensor drift on the same chamber, and the approval of an engineer.",
+    "signatures": [],
+    "sensors": [],
+    "actions": []
+   }
+  ],
+  "related_8d": []
+ },
+ {
+  "doc_id": "SOP-CVD-233",
+  "doc_type": "SOP",
+  "module": "CVD",
+  "title": "CVD Sensor data quality",
+  "sections": [
+   {
+    "section_id": "SOP-CVD-233.1",
+    "text": "CVD sensor data quality. Gaps longer than 30 s are reported as missing and never filled with zero. Check tool clock offset against MES weekly.",
+    "signatures": [],
+    "sensors": [],
+    "actions": []
+   }
+  ],
+  "related_8d": []
+ },
+ {
+  "doc_id": "SOP-CVD-234",
+  "doc_type": "SOP",
+  "module": "CVD",
+  "title": "CVD Restart after abort",
+  "sections": [
+   {
+    "section_id": "SOP-CVD-234.1",
+    "text": "CVD restart after abort. After an aborted run, inspect the chamber and run a seasoning recipe before production.",
+    "signatures": [],
+    "sensors": [],
+    "actions": []
+   }
+  ],
+  "related_8d": []
+ },
+ {
+  "doc_id": "SOP-CVD-235",
+  "doc_type": "SOP",
+  "module": "CVD",
+  "title": "CVD Consumable life tracking",
+  "sections": [
+   {
+    "section_id": "SOP-CVD-235.1",
+    "text": "CVD consumable life tracking. Track pad, ring and showerhead life and replace before the rated limit.",
+    "signatures": [],
+    "sensors": [],
+    "actions": []
+   }
+  ],
+  "related_8d": []
+ },
+ {
+  "doc_id": "SOP-LITHO-330",
+  "doc_type": "SOP",
+  "module": "LITHO",
+  "title": "LITHO Daily qualification checks",
+  "sections": [
+   {
+    "section_id": "SOP-LITHO-330.1",
+    "text": "LITHO daily qualification checks. Run the monitor wafer and record results before release.",
+    "signatures": [],
+    "sensors": [],
+    "actions": []
+   }
+  ],
+  "related_8d": []
+ },
+ {
+  "doc_id": "SOP-LITHO-331",
+  "doc_type": "SOP",
+  "module": "LITHO",
+  "title": "LITHO Preventive maintenance intervals",
+  "sections": [
+   {
+    "section_id": "SOP-LITHO-331.1",
+    "text": "LITHO preventive maintenance intervals. Wet clean every 300-450 RF hours and dry clean every 40-60 h. Record replaced parts and the chamber restart time.",
+    "signatures": [],
+    "sensors": [],
+    "actions": []
+   }
+  ],
+  "related_8d": []
+ },
+ {
+  "doc_id": "SOP-LITHO-332",
+  "doc_type": "SOP",
+  "module": "LITHO",
+  "title": "LITHO Lot hold and release rules",
+  "sections": [
+   {
+    "section_id": "SOP-LITHO-332.1",
+    "text": "LITHO lot hold and release rules. A lot hold needs both a cohort yield loss and a sensor drift on the same chamber, and the approval of an engineer.",
+    "signatures": [],
+    "sensors": [],
+    "actions": []
+   }
+  ],
+  "related_8d": []
+ },
+ {
+  "doc_id": "SOP-LITHO-333",
+  "doc_type": "SOP",
+  "module": "LITHO",
+  "title": "LITHO Sensor data quality",
+  "sections": [
+   {
+    "section_id": "SOP-LITHO-333.1",
+    "text": "LITHO sensor data quality. Gaps longer than 30 s are reported as missing and never filled with zero. Check tool clock offset against MES weekly.",
+    "signatures": [],
+    "sensors": [],
+    "actions": []
+   }
+  ],
+  "related_8d": []
+ },
+ {
+  "doc_id": "SOP-LITHO-334",
+  "doc_type": "SOP",
+  "module": "LITHO",
+  "title": "LITHO Restart after abort",
+  "sections": [
+   {
+    "section_id": "SOP-LITHO-334.1",
+    "text": "LITHO restart after abort. After an aborted run, inspect the chamber and run a seasoning recipe before production.",
+    "signatures": [],
+    "sensors": [],
+    "actions": []
+   }
+  ],
+  "related_8d": []
+ },
+ {
+  "doc_id": "SOP-LITHO-335",
+  "doc_type": "SOP",
+  "module": "LITHO",
+  "title": "LITHO Consumable life tracking",
+  "sections": [
+   {
+    "section_id": "SOP-LITHO-335.1",
+    "text": "LITHO consumable life tracking. Track pad, ring and showerhead life and replace before the rated limit.",
+    "signatures": [],
+    "sensors": [],
+    "actions": []
+   }
+  ],
+  "related_8d": []
+ },
+ {
+  "doc_id": "SOP-CMP-430",
+  "doc_type": "SOP",
+  "module": "CMP",
+  "title": "CMP Daily qualification checks",
+  "sections": [
+   {
+    "section_id": "SOP-CMP-430.1",
+    "text": "CMP daily qualification checks. Run the monitor wafer and record results before release.",
+    "signatures": [],
+    "sensors": [],
+    "actions": []
+   }
+  ],
+  "related_8d": []
+ },
+ {
+  "doc_id": "SOP-CMP-431",
+  "doc_type": "SOP",
+  "module": "CMP",
+  "title": "CMP Preventive maintenance intervals",
+  "sections": [
+   {
+    "section_id": "SOP-CMP-431.1",
+    "text": "CMP preventive maintenance intervals. Wet clean every 300-450 RF hours and dry clean every 40-60 h. Record replaced parts and the chamber restart time.",
+    "signatures": [],
+    "sensors": [],
+    "actions": []
+   }
+  ],
+  "related_8d": []
+ },
+ {
+  "doc_id": "SOP-CMP-432",
+  "doc_type": "SOP",
+  "module": "CMP",
+  "title": "CMP Lot hold and release rules",
+  "sections": [
+   {
+    "section_id": "SOP-CMP-432.1",
+    "text": "CMP lot hold and release rules. A lot hold needs both a cohort yield loss and a sensor drift on the same chamber, and the approval of an engineer.",
+    "signatures": [],
+    "sensors": [],
+    "actions": []
+   }
+  ],
+  "related_8d": []
+ },
+ {
+  "doc_id": "SOP-CMP-433",
+  "doc_type": "SOP",
+  "module": "CMP",
+  "title": "CMP Sensor data quality",
+  "sections": [
+   {
+    "section_id": "SOP-CMP-433.1",
+    "text": "CMP sensor data quality. Gaps longer than 30 s are reported as missing and never filled with zero. Check tool clock offset against MES weekly.",
+    "signatures": [],
+    "sensors": [],
+    "actions": []
+   }
+  ],
+  "related_8d": []
+ },
+ {
+  "doc_id": "SOP-CMP-434",
+  "doc_type": "SOP",
+  "module": "CMP",
+  "title": "CMP Restart after abort",
+  "sections": [
+   {
+    "section_id": "SOP-CMP-434.1",
+    "text": "CMP restart after abort. After an aborted run, inspect the chamber and run a seasoning recipe before production.",
+    "signatures": [],
+    "sensors": [],
+    "actions": []
+   }
+  ],
+  "related_8d": []
+ },
+ {
+  "doc_id": "SOP-CMP-435",
+  "doc_type": "SOP",
+  "module": "CMP",
+  "title": "CMP Consumable life tracking",
+  "sections": [
+   {
+    "section_id": "SOP-CMP-435.1",
+    "text": "CMP consumable life tracking. Track pad, ring and showerhead life and replace before the rated limit.",
+    "signatures": [],
+    "sensors": [],
+    "actions": []
+   }
+  ],
+  "related_8d": []
+ },
+ {
+  "doc_id": "SOP-HANDLING-530",
+  "doc_type": "SOP",
+  "module": "CMP",
+  "title": "CMP Daily qualification checks",
+  "sections": [
+   {
+    "section_id": "SOP-HANDLING-530.1",
+    "text": "CMP daily qualification checks. Run the monitor wafer and record results before release.",
+    "signatures": [],
+    "sensors": [],
+    "actions": []
+   }
+  ],
+  "related_8d": []
+ },
+ {
+  "doc_id": "SOP-HANDLING-531",
+  "doc_type": "SOP",
+  "module": "CMP",
+  "title": "CMP Preventive maintenance intervals",
+  "sections": [
+   {
+    "section_id": "SOP-HANDLING-531.1",
+    "text": "CMP preventive maintenance intervals. Wet clean every 300-450 RF hours and dry clean every 40-60 h. Record replaced parts and the chamber restart time.",
+    "signatures": [],
+    "sensors": [],
+    "actions": []
+   }
+  ],
+  "related_8d": []
+ },
+ {
+  "doc_id": "SOP-HANDLING-532",
+  "doc_type": "SOP",
+  "module": "CMP",
+  "title": "CMP Lot hold and release rules",
+  "sections": [
+   {
+    "section_id": "SOP-HANDLING-532.1",
+    "text": "CMP lot hold and release rules. A lot hold needs both a cohort yield loss and a sensor drift on the same chamber, and the approval of an engineer.",
+    "signatures": [],
+    "sensors": [],
+    "actions": []
+   }
+  ],
+  "related_8d": []
+ },
+ {
+  "doc_id": "SOP-GEN-900",
+  "doc_type": "SOP",
+  "module": "GEN",
+  "title": "Unrecognised wafer signature procedure",
+  "related_8d": [],
+  "sections": [
+   {
+    "section_id": "SOP-GEN-900.1",
+    "text": "When a wafer map matches no known signature (novel pattern), do not force a class. Send the lot to engineer review and monitor suspect chambers.",
+    "signatures": [
+     "NOVEL"
+    ],
+    "sensors": [],
+    "actions": [
+     "ENGINEER_REVIEW",
+     "MONITOR"
+    ]
+   }
+  ]
+ },
+ {
+  "doc_id": "8D-2025-0317",
+  "doc_type": "8D",
+  "module": "ETCH",
+  "title": "Edge-Ring excursion traced to worn focus ring",
+  "related_8d": [],
+  "sections": [
+   {
+    "section_id": "8D-2025-0317.1",
+    "text": "D2: a continuous ring of failing dies at the wafer edge (Edge-Ring) on several wafers. D4: root cause worn focus ring on a ETCH chamber, shown by RF_FWD_PWR_W, RF_REFL_PWR_W, RF_HOURS. D5: DRY_CLEAN, INSPECT_FOCUS_RING. D6: yield recovered after 2 days of monitoring.",
+    "signatures": [
+     "Edge-Ring"
+    ],
+    "sensors": [
+     "RF_FWD_PWR_W",
+     "RF_REFL_PWR_W",
+     "RF_HOURS"
+    ],
+    "actions": [
+     "DRY_CLEAN",
+     "INSPECT_FOCUS_RING"
+    ]
+   }
+  ]
+ },
+ {
+  "doc_id": "8D-2025-0324",
+  "doc_type": "8D",
+  "module": "ETCH",
+  "title": "Edge-Loc excursion traced to uneven focus ring erosion",
+  "related_8d": [],
+  "sections": [
+   {
+    "section_id": "8D-2025-0324.1",
+    "text": "D2: a localised arc of failing dies at the wafer edge (Edge-Loc) on several wafers. D4: root cause uneven focus ring erosion on a ETCH chamber, shown by RF_FWD_PWR_W, RF_REFL_PWR_W, RF_HOURS. D5: DRY_CLEAN, INSPECT_FOCUS_RING. D6: yield recovered after 2 days of monitoring.",
+    "signatures": [
+     "Edge-Loc"
+    ],
+    "sensors": [
+     "RF_FWD_PWR_W",
+     "RF_REFL_PWR_W",
+     "RF_HOURS"
+    ],
+    "actions": [
+     "DRY_CLEAN",
+     "INSPECT_FOCUS_RING"
+    ]
+   }
+  ]
+ },
+ {
+  "doc_id": "8D-2025-0331",
+  "doc_type": "8D",
+  "module": "CVD",
+  "title": "Center excursion traced to showerhead temperature drift",
+  "related_8d": [],
+  "sections": [
+   {
+    "section_id": "8D-2025-0331.1",
+    "text": "D2: a blob of failing dies at the wafer centre (Center) on several wafers. D4: root cause showerhead temperature drift on a CVD chamber, shown by SHOWERHEAD_TEMP_C, CHMBR_PRESS_mTorr. D5: INSPECT_SHOWERHEAD, DRY_CLEAN. D6: yield recovered after 2 days of monitoring.",
+    "signatures": [
+     "Center"
+    ],
+    "sensors": [
+     "SHOWERHEAD_TEMP_C",
+     "CHMBR_PRESS_mTorr"
+    ],
+    "actions": [
+     "INSPECT_SHOWERHEAD",
+     "DRY_CLEAN"
+    ]
+   }
+  ]
+ },
+ {
+  "doc_id": "8D-2025-0338",
+  "doc_type": "8D",
+  "module": "LITHO",
+  "title": "Donut excursion traced to bake plate mid-zone temperature offset",
+  "related_8d": [],
+  "sections": [
+   {
+    "section_id": "8D-2025-0338.1",
+    "text": "D2: a donut of failing dies at mid radius (Donut) on several wafers. D4: root cause bake plate mid-zone temperature offset on a LITHO chamber, shown by HOTPLATE_Z2_C, HOTPLATE_Z1_C, HOTPLATE_Z3_C. D5: CHECK_BAKE_PLATE. D6: yield recovered after 2 days of monitoring.",
+    "signatures": [
+     "Donut"
+    ],
+    "sensors": [
+     "HOTPLATE_Z2_C",
+     "HOTPLATE_Z1_C",
+     "HOTPLATE_Z3_C"
+    ],
+    "actions": [
+     "CHECK_BAKE_PLATE"
+    ]
+   }
+  ]
+ },
+ {
+  "doc_id": "8D-2025-0345",
+  "doc_type": "8D",
+  "module": "CMP",
+  "title": "Scratch excursion traced to downforce spikes or handler vibration",
+  "related_8d": [],
+  "sections": [
+   {
+    "section_id": "8D-2025-0345.1",
+    "text": "D2: a thin line of failing dies (Scratch) on several wafers. D4: root cause downforce spikes or handler vibration on a CMP chamber, shown by CMP_DOWNFORCE_psi, ROBOT_ARM_VIB_g. D5: INSPECT_CMP_HEAD, INSPECT_HANDLER. D6: yield recovered after 2 days of monitoring.",
+    "signatures": [
+     "Scratch"
+    ],
+    "sensors": [
+     "CMP_DOWNFORCE_psi",
+     "ROBOT_ARM_VIB_g"
+    ],
+    "actions": [
+     "INSPECT_CMP_HEAD",
+     "INSPECT_HANDLER"
+    ]
+   }
+  ]
+ },
+ {
+  "doc_id": "8D-2025-0352",
+  "doc_type": "8D",
+  "module": "CVD",
+  "title": "Loc excursion traced to particle burst from poor seasoning after PM",
+  "related_8d": [],
+  "sections": [
+   {
+    "section_id": "8D-2025-0352.1",
+    "text": "D2: a local cluster of failing dies (Loc) on several wafers. D4: root cause particle burst from poor seasoning after PM on a CVD chamber, shown by CHMBR_PRESS_mTorr. D5: SEASON_CHAMBER, DRY_CLEAN. D6: yield recovered after 2 days of monitoring.",
+    "signatures": [
+     "Loc"
+    ],
+    "sensors": [
+     "CHMBR_PRESS_mTorr"
+    ],
+    "actions": [
+     "SEASON_CHAMBER",
+     "DRY_CLEAN"
+    ]
+   }
+  ]
+ },
+ {
+  "doc_id": "8D-2025-0359",
+  "doc_type": "8D",
+  "module": "ETCH",
+  "title": "Edge-Ring excursion traced to worn focus ring",
+  "related_8d": [],
+  "sections": [
+   {
+    "section_id": "8D-2025-0359.1",
+    "text": "D2: a continuous ring of failing dies at the wafer edge (Edge-Ring) on several wafers. D4: root cause worn focus ring on a ETCH chamber, shown by RF_FWD_PWR_W, RF_REFL_PWR_W, RF_HOURS. D5: DRY_CLEAN, INSPECT_FOCUS_RING. D6: yield recovered after 3 days of monitoring.",
+    "signatures": [
+     "Edge-Ring"
+    ],
+    "sensors": [
+     "RF_FWD_PWR_W",
+     "RF_REFL_PWR_W",
+     "RF_HOURS"
+    ],
+    "actions": [
+     "DRY_CLEAN",
+     "INSPECT_FOCUS_RING"
+    ]
+   }
+  ]
+ },
+ {
+  "doc_id": "8D-2025-0366",
+  "doc_type": "8D",
+  "module": "ETCH",
+  "title": "Edge-Loc excursion traced to uneven focus ring erosion",
+  "related_8d": [],
+  "sections": [
+   {
+    "section_id": "8D-2025-0366.1",
+    "text": "D2: a localised arc of failing dies at the wafer edge (Edge-Loc) on several wafers. D4: root cause uneven focus ring erosion on a ETCH chamber, shown by RF_FWD_PWR_W, RF_REFL_PWR_W, RF_HOURS. D5: DRY_CLEAN, INSPECT_FOCUS_RING. D6: yield recovered after 3 days of monitoring.",
+    "signatures": [
+     "Edge-Loc"
+    ],
+    "sensors": [
+     "RF_FWD_PWR_W",
+     "RF_REFL_PWR_W",
+     "RF_HOURS"
+    ],
+    "actions": [
+     "DRY_CLEAN",
+     "INSPECT_FOCUS_RING"
+    ]
+   }
+  ]
+ },
+ {
+  "doc_id": "8D-2025-0373",
+  "doc_type": "8D",
+  "module": "CVD",
+  "title": "Center excursion traced to showerhead temperature drift",
+  "related_8d": [],
+  "sections": [
+   {
+    "section_id": "8D-2025-0373.1",
+    "text": "D2: a blob of failing dies at the wafer centre (Center) on several wafers. D4: root cause showerhead temperature drift on a CVD chamber, shown by SHOWERHEAD_TEMP_C, CHMBR_PRESS_mTorr. D5: INSPECT_SHOWERHEAD, DRY_CLEAN. D6: yield recovered after 3 days of monitoring.",
+    "signatures": [
+     "Center"
+    ],
+    "sensors": [
+     "SHOWERHEAD_TEMP_C",
+     "CHMBR_PRESS_mTorr"
+    ],
+    "actions": [
+     "INSPECT_SHOWERHEAD",
+     "DRY_CLEAN"
+    ]
+   }
+  ]
+ },
+ {
+  "doc_id": "8D-2025-0380",
+  "doc_type": "8D",
+  "module": "LITHO",
+  "title": "Donut excursion traced to bake plate mid-zone temperature offset",
+  "related_8d": [],
+  "sections": [
+   {
+    "section_id": "8D-2025-0380.1",
+    "text": "D2: a donut of failing dies at mid radius (Donut) on several wafers. D4: root cause bake plate mid-zone temperature offset on a LITHO chamber, shown by HOTPLATE_Z2_C, HOTPLATE_Z1_C, HOTPLATE_Z3_C. D5: CHECK_BAKE_PLATE. D6: yield recovered after 3 days of monitoring.",
+    "signatures": [
+     "Donut"
+    ],
+    "sensors": [
+     "HOTPLATE_Z2_C",
+     "HOTPLATE_Z1_C",
+     "HOTPLATE_Z3_C"
+    ],
+    "actions": [
+     "CHECK_BAKE_PLATE"
+    ]
+   }
+  ]
+ },
+ {
+  "doc_id": "8D-2025-0387",
+  "doc_type": "8D",
+  "module": "CMP",
+  "title": "Scratch excursion traced to downforce spikes or handler vibration",
+  "related_8d": [],
+  "sections": [
+   {
+    "section_id": "8D-2025-0387.1",
+    "text": "D2: a thin line of failing dies (Scratch) on several wafers. D4: root cause downforce spikes or handler vibration on a CMP chamber, shown by CMP_DOWNFORCE_psi, ROBOT_ARM_VIB_g. D5: INSPECT_CMP_HEAD, INSPECT_HANDLER. D6: yield recovered after 3 days of monitoring.",
+    "signatures": [
+     "Scratch"
+    ],
+    "sensors": [
+     "CMP_DOWNFORCE_psi",
+     "ROBOT_ARM_VIB_g"
+    ],
+    "actions": [
+     "INSPECT_CMP_HEAD",
+     "INSPECT_HANDLER"
+    ]
+   }
+  ]
+ },
+ {
+  "doc_id": "8D-2025-0394",
+  "doc_type": "8D",
+  "module": "ETCH",
+  "title": "Loc excursion traced to particle burst from poor seasoning after PM",
+  "related_8d": [],
+  "sections": [
+   {
+    "section_id": "8D-2025-0394.1",
+    "text": "D2: a local cluster of failing dies (Loc) on several wafers. D4: root cause particle burst from poor seasoning after PM on a ETCH chamber, shown by CHMBR_PRESS_mTorr. D5: SEASON_CHAMBER, DRY_CLEAN. D6: yield recovered after 3 days of monitoring.",
+    "signatures": [
+     "Loc"
+    ],
+    "sensors": [
+     "CHMBR_PRESS_mTorr"
+    ],
+    "actions": [
+     "SEASON_CHAMBER",
+     "DRY_CLEAN"
+    ]
+   }
+  ]
+ },
+ {
+  "doc_id": "8D-2025-0401",
+  "doc_type": "8D",
+  "module": "ETCH",
+  "title": "Edge-Ring excursion traced to worn focus ring",
+  "related_8d": [],
+  "sections": [
+   {
+    "section_id": "8D-2025-0401.1",
+    "text": "D2: a continuous ring of failing dies at the wafer edge (Edge-Ring) on several wafers. D4: root cause worn focus ring on a ETCH chamber, shown by RF_FWD_PWR_W, RF_REFL_PWR_W, RF_HOURS. D5: DRY_CLEAN, INSPECT_FOCUS_RING. D6: yield recovered after 4 days of monitoring.",
+    "signatures": [
+     "Edge-Ring"
+    ],
+    "sensors": [
+     "RF_FWD_PWR_W",
+     "RF_REFL_PWR_W",
+     "RF_HOURS"
+    ],
+    "actions": [
+     "DRY_CLEAN",
+     "INSPECT_FOCUS_RING"
+    ]
+   }
+  ]
+ },
+ {
+  "doc_id": "8D-2025-0408",
+  "doc_type": "8D",
+  "module": "ETCH",
+  "title": "Edge-Loc excursion traced to uneven focus ring erosion",
+  "related_8d": [],
+  "sections": [
+   {
+    "section_id": "8D-2025-0408.1",
+    "text": "D2: a localised arc of failing dies at the wafer edge (Edge-Loc) on several wafers. D4: root cause uneven focus ring erosion on a ETCH chamber, shown by RF_FWD_PWR_W, RF_REFL_PWR_W, RF_HOURS. D5: DRY_CLEAN, INSPECT_FOCUS_RING. D6: yield recovered after 4 days of monitoring.",
+    "signatures": [
+     "Edge-Loc"
+    ],
+    "sensors": [
+     "RF_FWD_PWR_W",
+     "RF_REFL_PWR_W",
+     "RF_HOURS"
+    ],
+    "actions": [
+     "DRY_CLEAN",
+     "INSPECT_FOCUS_RING"
+    ]
+   }
+  ]
+ },
+ {
+  "doc_id": "8D-2025-0415",
+  "doc_type": "8D",
+  "module": "CVD",
+  "title": "Center excursion traced to showerhead temperature drift",
+  "related_8d": [],
+  "sections": [
+   {
+    "section_id": "8D-2025-0415.1",
+    "text": "D2: a blob of failing dies at the wafer centre (Center) on several wafers. D4: root cause showerhead temperature drift on a CVD chamber, shown by SHOWERHEAD_TEMP_C, CHMBR_PRESS_mTorr. D5: INSPECT_SHOWERHEAD, DRY_CLEAN. D6: yield recovered after 4 days of monitoring.",
+    "signatures": [
+     "Center"
+    ],
+    "sensors": [
+     "SHOWERHEAD_TEMP_C",
+     "CHMBR_PRESS_mTorr"
+    ],
+    "actions": [
+     "INSPECT_SHOWERHEAD",
+     "DRY_CLEAN"
+    ]
+   }
+  ]
+ },
+ {
+  "doc_id": "8D-2025-0422",
+  "doc_type": "8D",
+  "module": "LITHO",
+  "title": "Donut excursion traced to bake plate mid-zone temperature offset",
+  "related_8d": [],
+  "sections": [
+   {
+    "section_id": "8D-2025-0422.1",
+    "text": "D2: a donut of failing dies at mid radius (Donut) on several wafers. D4: root cause bake plate mid-zone temperature offset on a LITHO chamber, shown by HOTPLATE_Z2_C, HOTPLATE_Z1_C, HOTPLATE_Z3_C. D5: CHECK_BAKE_PLATE. D6: yield recovered after 4 days of monitoring.",
+    "signatures": [
+     "Donut"
+    ],
+    "sensors": [
+     "HOTPLATE_Z2_C",
+     "HOTPLATE_Z1_C",
+     "HOTPLATE_Z3_C"
+    ],
+    "actions": [
+     "CHECK_BAKE_PLATE"
+    ]
+   }
+  ]
+ },
+ {
+  "doc_id": "8D-2025-0429",
+  "doc_type": "8D",
+  "module": "CMP",
+  "title": "Scratch excursion traced to downforce spikes or handler vibration",
+  "related_8d": [],
+  "sections": [
+   {
+    "section_id": "8D-2025-0429.1",
+    "text": "D2: a thin line of failing dies (Scratch) on several wafers. D4: root cause downforce spikes or handler vibration on a CMP chamber, shown by CMP_DOWNFORCE_psi, ROBOT_ARM_VIB_g. D5: INSPECT_CMP_HEAD, INSPECT_HANDLER. D6: yield recovered after 4 days of monitoring.",
+    "signatures": [
+     "Scratch"
+    ],
+    "sensors": [
+     "CMP_DOWNFORCE_psi",
+     "ROBOT_ARM_VIB_g"
+    ],
+    "actions": [
+     "INSPECT_CMP_HEAD",
+     "INSPECT_HANDLER"
+    ]
+   }
+  ]
+ },
+ {
+  "doc_id": "8D-2025-0436",
+  "doc_type": "8D",
+  "module": "CVD",
+  "title": "Loc excursion traced to particle burst from poor seasoning after PM",
+  "related_8d": [],
+  "sections": [
+   {
+    "section_id": "8D-2025-0436.1",
+    "text": "D2: a local cluster of failing dies (Loc) on several wafers. D4: root cause particle burst from poor seasoning after PM on a CVD chamber, shown by CHMBR_PRESS_mTorr. D5: SEASON_CHAMBER, DRY_CLEAN. D6: yield recovered after 4 days of monitoring.",
+    "signatures": [
+     "Loc"
+    ],
+    "sensors": [
+     "CHMBR_PRESS_mTorr"
+    ],
+    "actions": [
+     "SEASON_CHAMBER",
+     "DRY_CLEAN"
+    ]
+   }
+  ]
+ },
+ {
+  "doc_id": "8D-2025-0443",
+  "doc_type": "8D",
+  "module": "ETCH",
+  "title": "Edge-Ring excursion traced to worn focus ring",
+  "related_8d": [],
+  "sections": [
+   {
+    "section_id": "8D-2025-0443.1",
+    "text": "D2: a continuous ring of failing dies at the wafer edge (Edge-Ring) on several wafers. D4: root cause worn focus ring on a ETCH chamber, shown by RF_FWD_PWR_W, RF_REFL_PWR_W, RF_HOURS. D5: DRY_CLEAN, INSPECT_FOCUS_RING. D6: yield recovered after 5 days of monitoring.",
+    "signatures": [
+     "Edge-Ring"
+    ],
+    "sensors": [
+     "RF_FWD_PWR_W",
+     "RF_REFL_PWR_W",
+     "RF_HOURS"
+    ],
+    "actions": [
+     "DRY_CLEAN",
+     "INSPECT_FOCUS_RING"
+    ]
+   }
+  ]
+ },
+ {
+  "doc_id": "8D-2025-0450",
+  "doc_type": "8D",
+  "module": "ETCH",
+  "title": "Edge-Loc excursion traced to uneven focus ring erosion",
+  "related_8d": [],
+  "sections": [
+   {
+    "section_id": "8D-2025-0450.1",
+    "text": "D2: a localised arc of failing dies at the wafer edge (Edge-Loc) on several wafers. D4: root cause uneven focus ring erosion on a ETCH chamber, shown by RF_FWD_PWR_W, RF_REFL_PWR_W, RF_HOURS. D5: DRY_CLEAN, INSPECT_FOCUS_RING. D6: yield recovered after 5 days of monitoring.",
+    "signatures": [
+     "Edge-Loc"
+    ],
+    "sensors": [
+     "RF_FWD_PWR_W",
+     "RF_REFL_PWR_W",
+     "RF_HOURS"
+    ],
+    "actions": [
+     "DRY_CLEAN",
+     "INSPECT_FOCUS_RING"
+    ]
+   }
+  ]
+ },
+ {
+  "doc_id": "8D-2025-0457",
+  "doc_type": "8D",
+  "module": "CVD",
+  "title": "Center excursion traced to showerhead temperature drift",
+  "related_8d": [],
+  "sections": [
+   {
+    "section_id": "8D-2025-0457.1",
+    "text": "D2: a blob of failing dies at the wafer centre (Center) on several wafers. D4: root cause showerhead temperature drift on a CVD chamber, shown by SHOWERHEAD_TEMP_C, CHMBR_PRESS_mTorr. D5: INSPECT_SHOWERHEAD, DRY_CLEAN. D6: yield recovered after 5 days of monitoring.",
+    "signatures": [
+     "Center"
+    ],
+    "sensors": [
+     "SHOWERHEAD_TEMP_C",
+     "CHMBR_PRESS_mTorr"
+    ],
+    "actions": [
+     "INSPECT_SHOWERHEAD",
+     "DRY_CLEAN"
+    ]
+   }
+  ]
+ },
+ {
+  "doc_id": "8D-2025-0464",
+  "doc_type": "8D",
+  "module": "LITHO",
+  "title": "Donut excursion traced to bake plate mid-zone temperature offset",
+  "related_8d": [],
+  "sections": [
+   {
+    "section_id": "8D-2025-0464.1",
+    "text": "D2: a donut of failing dies at mid radius (Donut) on several wafers. D4: root cause bake plate mid-zone temperature offset on a LITHO chamber, shown by HOTPLATE_Z2_C, HOTPLATE_Z1_C, HOTPLATE_Z3_C. D5: CHECK_BAKE_PLATE. D6: yield recovered after 5 days of monitoring.",
+    "signatures": [
+     "Donut"
+    ],
+    "sensors": [
+     "HOTPLATE_Z2_C",
+     "HOTPLATE_Z1_C",
+     "HOTPLATE_Z3_C"
+    ],
+    "actions": [
+     "CHECK_BAKE_PLATE"
+    ]
+   }
+  ]
+ },
+ {
+  "doc_id": "8D-2025-0471",
+  "doc_type": "8D",
+  "module": "CMP",
+  "title": "Scratch excursion traced to downforce spikes or handler vibration",
+  "related_8d": [],
+  "sections": [
+   {
+    "section_id": "8D-2025-0471.1",
+    "text": "D2: a thin line of failing dies (Scratch) on several wafers. D4: root cause downforce spikes or handler vibration on a CMP chamber, shown by CMP_DOWNFORCE_psi, ROBOT_ARM_VIB_g. D5: INSPECT_CMP_HEAD, INSPECT_HANDLER. D6: yield recovered after 5 days of monitoring.",
+    "signatures": [
+     "Scratch"
+    ],
+    "sensors": [
+     "CMP_DOWNFORCE_psi",
+     "ROBOT_ARM_VIB_g"
+    ],
+    "actions": [
+     "INSPECT_CMP_HEAD",
+     "INSPECT_HANDLER"
+    ]
+   }
+  ]
+ },
+ {
+  "doc_id": "8D-2025-0478",
+  "doc_type": "8D",
+  "module": "ETCH",
+  "title": "Loc excursion traced to particle burst from poor seasoning after PM",
+  "related_8d": [],
+  "sections": [
+   {
+    "section_id": "8D-2025-0478.1",
+    "text": "D2: a local cluster of failing dies (Loc) on several wafers. D4: root cause particle burst from poor seasoning after PM on a ETCH chamber, shown by CHMBR_PRESS_mTorr. D5: SEASON_CHAMBER, DRY_CLEAN. D6: yield recovered after 5 days of monitoring.",
+    "signatures": [
+     "Loc"
+    ],
+    "sensors": [
+     "CHMBR_PRESS_mTorr"
+    ],
+    "actions": [
+     "SEASON_CHAMBER",
+     "DRY_CLEAN"
+    ]
+   }
+  ]
+ },
+ {
+  "doc_id": "8D-2025-0485",
+  "doc_type": "8D",
+  "module": "ETCH",
+  "title": "Edge-Ring excursion traced to worn focus ring",
+  "related_8d": [],
+  "sections": [
+   {
+    "section_id": "8D-2025-0485.1",
+    "text": "D2: a continuous ring of failing dies at the wafer edge (Edge-Ring) on several wafers. D4: root cause worn focus ring on a ETCH chamber, shown by RF_FWD_PWR_W, RF_REFL_PWR_W, RF_HOURS. D5: DRY_CLEAN, INSPECT_FOCUS_RING. D6: yield recovered after 6 days of monitoring.",
+    "signatures": [
+     "Edge-Ring"
+    ],
+    "sensors": [
+     "RF_FWD_PWR_W",
+     "RF_REFL_PWR_W",
+     "RF_HOURS"
+    ],
+    "actions": [
+     "DRY_CLEAN",
+     "INSPECT_FOCUS_RING"
+    ]
+   }
+  ]
+ },
+ {
+  "doc_id": "8D-2025-0492",
+  "doc_type": "8D",
+  "module": "ETCH",
+  "title": "Edge-Loc excursion traced to uneven focus ring erosion",
+  "related_8d": [],
+  "sections": [
+   {
+    "section_id": "8D-2025-0492.1",
+    "text": "D2: a localised arc of failing dies at the wafer edge (Edge-Loc) on several wafers. D4: root cause uneven focus ring erosion on a ETCH chamber, shown by RF_FWD_PWR_W, RF_REFL_PWR_W, RF_HOURS. D5: DRY_CLEAN, INSPECT_FOCUS_RING. D6: yield recovered after 6 days of monitoring.",
+    "signatures": [
+     "Edge-Loc"
+    ],
+    "sensors": [
+     "RF_FWD_PWR_W",
+     "RF_REFL_PWR_W",
+     "RF_HOURS"
+    ],
+    "actions": [
+     "DRY_CLEAN",
+     "INSPECT_FOCUS_RING"
+    ]
+   }
+  ]
+ },
+ {
+  "doc_id": "8D-2025-0499",
+  "doc_type": "8D",
+  "module": "CVD",
+  "title": "Center excursion traced to showerhead temperature drift",
+  "related_8d": [],
+  "sections": [
+   {
+    "section_id": "8D-2025-0499.1",
+    "text": "D2: a blob of failing dies at the wafer centre (Center) on several wafers. D4: root cause showerhead temperature drift on a CVD chamber, shown by SHOWERHEAD_TEMP_C, CHMBR_PRESS_mTorr. D5: INSPECT_SHOWERHEAD, DRY_CLEAN. D6: yield recovered after 6 days of monitoring.",
+    "signatures": [
+     "Center"
+    ],
+    "sensors": [
+     "SHOWERHEAD_TEMP_C",
+     "CHMBR_PRESS_mTorr"
+    ],
+    "actions": [
+     "INSPECT_SHOWERHEAD",
+     "DRY_CLEAN"
+    ]
+   }
+  ]
+ },
+ {
+  "doc_id": "8D-2025-0506",
+  "doc_type": "8D",
+  "module": "LITHO",
+  "title": "Donut excursion traced to bake plate mid-zone temperature offset",
+  "related_8d": [],
+  "sections": [
+   {
+    "section_id": "8D-2025-0506.1",
+    "text": "D2: a donut of failing dies at mid radius (Donut) on several wafers. D4: root cause bake plate mid-zone temperature offset on a LITHO chamber, shown by HOTPLATE_Z2_C, HOTPLATE_Z1_C, HOTPLATE_Z3_C. D5: CHECK_BAKE_PLATE. D6: yield recovered after 6 days of monitoring.",
+    "signatures": [
+     "Donut"
+    ],
+    "sensors": [
+     "HOTPLATE_Z2_C",
+     "HOTPLATE_Z1_C",
+     "HOTPLATE_Z3_C"
+    ],
+    "actions": [
+     "CHECK_BAKE_PLATE"
+    ]
+   }
+  ]
+ },
+ {
+  "doc_id": "8D-2025-0513",
+  "doc_type": "8D",
+  "module": "CMP",
+  "title": "Scratch excursion traced to downforce spikes or handler vibration",
+  "related_8d": [],
+  "sections": [
+   {
+    "section_id": "8D-2025-0513.1",
+    "text": "D2: a thin line of failing dies (Scratch) on several wafers. D4: root cause downforce spikes or handler vibration on a CMP chamber, shown by CMP_DOWNFORCE_psi, ROBOT_ARM_VIB_g. D5: INSPECT_CMP_HEAD, INSPECT_HANDLER. D6: yield recovered after 6 days of monitoring.",
+    "signatures": [
+     "Scratch"
+    ],
+    "sensors": [
+     "CMP_DOWNFORCE_psi",
+     "ROBOT_ARM_VIB_g"
+    ],
+    "actions": [
+     "INSPECT_CMP_HEAD",
+     "INSPECT_HANDLER"
+    ]
+   }
+  ]
+ },
+ {
+  "doc_id": "8D-2025-0520",
+  "doc_type": "8D",
+  "module": "CVD",
+  "title": "Loc excursion traced to particle burst from poor seasoning after PM",
+  "related_8d": [],
+  "sections": [
+   {
+    "section_id": "8D-2025-0520.1",
+    "text": "D2: a local cluster of failing dies (Loc) on several wafers. D4: root cause particle burst from poor seasoning after PM on a CVD chamber, shown by CHMBR_PRESS_mTorr. D5: SEASON_CHAMBER, DRY_CLEAN. D6: yield recovered after 6 days of monitoring.",
+    "signatures": [
+     "Loc"
+    ],
+    "sensors": [
+     "CHMBR_PRESS_mTorr"
+    ],
+    "actions": [
+     "SEASON_CHAMBER",
+     "DRY_CLEAN"
+    ]
+   }
+  ]
+ },
+ {
+  "doc_id": "8D-2025-0527",
+  "doc_type": "8D",
+  "module": "ETCH",
+  "title": "Edge-Ring excursion traced to worn focus ring",
+  "related_8d": [],
+  "sections": [
+   {
+    "section_id": "8D-2025-0527.1",
+    "text": "D2: a continuous ring of failing dies at the wafer edge (Edge-Ring) on several wafers. D4: root cause worn focus ring on a ETCH chamber, shown by RF_FWD_PWR_W, RF_REFL_PWR_W, RF_HOURS. D5: DRY_CLEAN, INSPECT_FOCUS_RING. D6: yield recovered after 7 days of monitoring.",
+    "signatures": [
+     "Edge-Ring"
+    ],
+    "sensors": [
+     "RF_FWD_PWR_W",
+     "RF_REFL_PWR_W",
+     "RF_HOURS"
+    ],
+    "actions": [
+     "DRY_CLEAN",
+     "INSPECT_FOCUS_RING"
+    ]
+   }
+  ]
+ },
+ {
+  "doc_id": "8D-2025-0534",
+  "doc_type": "8D",
+  "module": "ETCH",
+  "title": "Edge-Loc excursion traced to uneven focus ring erosion",
+  "related_8d": [],
+  "sections": [
+   {
+    "section_id": "8D-2025-0534.1",
+    "text": "D2: a localised arc of failing dies at the wafer edge (Edge-Loc) on several wafers. D4: root cause uneven focus ring erosion on a ETCH chamber, shown by RF_FWD_PWR_W, RF_REFL_PWR_W, RF_HOURS. D5: DRY_CLEAN, INSPECT_FOCUS_RING. D6: yield recovered after 7 days of monitoring.",
+    "signatures": [
+     "Edge-Loc"
+    ],
+    "sensors": [
+     "RF_FWD_PWR_W",
+     "RF_REFL_PWR_W",
+     "RF_HOURS"
+    ],
+    "actions": [
+     "DRY_CLEAN",
+     "INSPECT_FOCUS_RING"
+    ]
+   }
+  ]
+ },
+ {
+  "doc_id": "8D-2025-0541",
+  "doc_type": "8D",
+  "module": "CVD",
+  "title": "Center excursion traced to showerhead temperature drift",
+  "related_8d": [],
+  "sections": [
+   {
+    "section_id": "8D-2025-0541.1",
+    "text": "D2: a blob of failing dies at the wafer centre (Center) on several wafers. D4: root cause showerhead temperature drift on a CVD chamber, shown by SHOWERHEAD_TEMP_C, CHMBR_PRESS_mTorr. D5: INSPECT_SHOWERHEAD, DRY_CLEAN. D6: yield recovered after 7 days of monitoring.",
+    "signatures": [
+     "Center"
+    ],
+    "sensors": [
+     "SHOWERHEAD_TEMP_C",
+     "CHMBR_PRESS_mTorr"
+    ],
+    "actions": [
+     "INSPECT_SHOWERHEAD",
+     "DRY_CLEAN"
+    ]
+   }
+  ]
+ },
+ {
+  "doc_id": "8D-2025-0548",
+  "doc_type": "8D",
+  "module": "LITHO",
+  "title": "Donut excursion traced to bake plate mid-zone temperature offset",
+  "related_8d": [],
+  "sections": [
+   {
+    "section_id": "8D-2025-0548.1",
+    "text": "D2: a donut of failing dies at mid radius (Donut) on several wafers. D4: root cause bake plate mid-zone temperature offset on a LITHO chamber, shown by HOTPLATE_Z2_C, HOTPLATE_Z1_C, HOTPLATE_Z3_C. D5: CHECK_BAKE_PLATE. D6: yield recovered after 7 days of monitoring.",
+    "signatures": [
+     "Donut"
+    ],
+    "sensors": [
+     "HOTPLATE_Z2_C",
+     "HOTPLATE_Z1_C",
+     "HOTPLATE_Z3_C"
+    ],
+    "actions": [
+     "CHECK_BAKE_PLATE"
+    ]
+   }
+  ]
+ },
+ {
+  "doc_id": "8D-2025-0555",
+  "doc_type": "8D",
+  "module": "CMP",
+  "title": "Scratch excursion traced to downforce spikes or handler vibration",
+  "related_8d": [],
+  "sections": [
+   {
+    "section_id": "8D-2025-0555.1",
+    "text": "D2: a thin line of failing dies (Scratch) on several wafers. D4: root cause downforce spikes or handler vibration on a CMP chamber, shown by CMP_DOWNFORCE_psi, ROBOT_ARM_VIB_g. D5: INSPECT_CMP_HEAD, INSPECT_HANDLER. D6: yield recovered after 7 days of monitoring.",
+    "signatures": [
+     "Scratch"
+    ],
+    "sensors": [
+     "CMP_DOWNFORCE_psi",
+     "ROBOT_ARM_VIB_g"
+    ],
+    "actions": [
+     "INSPECT_CMP_HEAD",
+     "INSPECT_HANDLER"
+    ]
+   }
+  ]
+ },
+ {
+  "doc_id": "8D-2025-0562",
+  "doc_type": "8D",
+  "module": "ETCH",
+  "title": "Loc excursion traced to particle burst from poor seasoning after PM",
+  "related_8d": [],
+  "sections": [
+   {
+    "section_id": "8D-2025-0562.1",
+    "text": "D2: a local cluster of failing dies (Loc) on several wafers. D4: root cause particle burst from poor seasoning after PM on a ETCH chamber, shown by CHMBR_PRESS_mTorr. D5: SEASON_CHAMBER, DRY_CLEAN. D6: yield recovered after 7 days of monitoring.",
+    "signatures": [
+     "Loc"
+    ],
+    "sensors": [
+     "CHMBR_PRESS_mTorr"
+    ],
+    "actions": [
+     "SEASON_CHAMBER",
+     "DRY_CLEAN"
+    ]
+   }
+  ]
+ },
+ {
+  "doc_id": "8D-2025-0569",
+  "doc_type": "8D",
+  "module": "ETCH",
+  "title": "Edge-Ring excursion traced to worn focus ring",
+  "related_8d": [],
+  "sections": [
+   {
+    "section_id": "8D-2025-0569.1",
+    "text": "D2: a continuous ring of failing dies at the wafer edge (Edge-Ring) on several wafers. D4: root cause worn focus ring on a ETCH chamber, shown by RF_FWD_PWR_W, RF_REFL_PWR_W, RF_HOURS. D5: DRY_CLEAN, INSPECT_FOCUS_RING. D6: yield recovered after 8 days of monitoring.",
+    "signatures": [
+     "Edge-Ring"
+    ],
+    "sensors": [
+     "RF_FWD_PWR_W",
+     "RF_REFL_PWR_W",
+     "RF_HOURS"
+    ],
+    "actions": [
+     "DRY_CLEAN",
+     "INSPECT_FOCUS_RING"
+    ]
+   }
+  ]
+ },
+ {
+  "doc_id": "8D-2025-0576",
+  "doc_type": "8D",
+  "module": "ETCH",
+  "title": "Edge-Loc excursion traced to uneven focus ring erosion",
+  "related_8d": [],
+  "sections": [
+   {
+    "section_id": "8D-2025-0576.1",
+    "text": "D2: a localised arc of failing dies at the wafer edge (Edge-Loc) on several wafers. D4: root cause uneven focus ring erosion on a ETCH chamber, shown by RF_FWD_PWR_W, RF_REFL_PWR_W, RF_HOURS. D5: DRY_CLEAN, INSPECT_FOCUS_RING. D6: yield recovered after 8 days of monitoring.",
+    "signatures": [
+     "Edge-Loc"
+    ],
+    "sensors": [
+     "RF_FWD_PWR_W",
+     "RF_REFL_PWR_W",
+     "RF_HOURS"
+    ],
+    "actions": [
+     "DRY_CLEAN",
+     "INSPECT_FOCUS_RING"
+    ]
+   }
+  ]
+ },
+ {
+  "doc_id": "8D-2025-0583",
+  "doc_type": "8D",
+  "module": "CVD",
+  "title": "Center excursion traced to showerhead temperature drift",
+  "related_8d": [],
+  "sections": [
+   {
+    "section_id": "8D-2025-0583.1",
+    "text": "D2: a blob of failing dies at the wafer centre (Center) on several wafers. D4: root cause showerhead temperature drift on a CVD chamber, shown by SHOWERHEAD_TEMP_C, CHMBR_PRESS_mTorr. D5: INSPECT_SHOWERHEAD, DRY_CLEAN. D6: yield recovered after 8 days of monitoring.",
+    "signatures": [
+     "Center"
+    ],
+    "sensors": [
+     "SHOWERHEAD_TEMP_C",
+     "CHMBR_PRESS_mTorr"
+    ],
+    "actions": [
+     "INSPECT_SHOWERHEAD",
+     "DRY_CLEAN"
+    ]
+   }
+  ]
+ },
+ {
+  "doc_id": "8D-2025-0590",
+  "doc_type": "8D",
+  "module": "LITHO",
+  "title": "Donut excursion traced to bake plate mid-zone temperature offset",
+  "related_8d": [],
+  "sections": [
+   {
+    "section_id": "8D-2025-0590.1",
+    "text": "D2: a donut of failing dies at mid radius (Donut) on several wafers. D4: root cause bake plate mid-zone temperature offset on a LITHO chamber, shown by HOTPLATE_Z2_C, HOTPLATE_Z1_C, HOTPLATE_Z3_C. D5: CHECK_BAKE_PLATE. D6: yield recovered after 8 days of monitoring.",
+    "signatures": [
+     "Donut"
+    ],
+    "sensors": [
+     "HOTPLATE_Z2_C",
+     "HOTPLATE_Z1_C",
+     "HOTPLATE_Z3_C"
+    ],
+    "actions": [
+     "CHECK_BAKE_PLATE"
+    ]
+   }
+  ]
+ },
+ {
+  "doc_id": "8D-2025-0597",
+  "doc_type": "8D",
+  "module": "CMP",
+  "title": "Scratch excursion traced to downforce spikes or handler vibration",
+  "related_8d": [],
+  "sections": [
+   {
+    "section_id": "8D-2025-0597.1",
+    "text": "D2: a thin line of failing dies (Scratch) on several wafers. D4: root cause downforce spikes or handler vibration on a CMP chamber, shown by CMP_DOWNFORCE_psi, ROBOT_ARM_VIB_g. D5: INSPECT_CMP_HEAD, INSPECT_HANDLER. D6: yield recovered after 8 days of monitoring.",
+    "signatures": [
+     "Scratch"
+    ],
+    "sensors": [
+     "CMP_DOWNFORCE_psi",
+     "ROBOT_ARM_VIB_g"
+    ],
+    "actions": [
+     "INSPECT_CMP_HEAD",
+     "INSPECT_HANDLER"
+    ]
+   }
+  ]
+ },
+ {
+  "doc_id": "8D-2025-0604",
+  "doc_type": "8D",
+  "module": "CVD",
+  "title": "Loc excursion traced to particle burst from poor seasoning after PM",
+  "related_8d": [],
+  "sections": [
+   {
+    "section_id": "8D-2025-0604.1",
+    "text": "D2: a local cluster of failing dies (Loc) on several wafers. D4: root cause particle burst from poor seasoning after PM on a CVD chamber, shown by CHMBR_PRESS_mTorr. D5: SEASON_CHAMBER, DRY_CLEAN. D6: yield recovered after 8 days of monitoring.",
+    "signatures": [
+     "Loc"
+    ],
+    "sensors": [
+     "CHMBR_PRESS_mTorr"
+    ],
+    "actions": [
+     "SEASON_CHAMBER",
+     "DRY_CLEAN"
+    ]
+   }
+  ]
+ }
+]

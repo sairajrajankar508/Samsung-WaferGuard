@@ -1,0 +1,127 @@
+{
+  "result": {
+    "lot_id": "lot2695",
+    "signature": "Edge-Ring",
+    "root_chamber": "ETCH-05B",
+    "case_id": "EXC-2026-1207-0009",
+    "predicted_signature": "NOVEL",
+    "named_chamber": "ETCH-05B",
+    "top1": true,
+    "top3": true,
+    "drafted": true,
+    "falsified": true,
+    "downstream_blame": false,
+    "citations_ok": true,
+    "hold_recommended": false,
+    "loops": 3,
+    "seconds": 0.76
+  },
+  "trace": [
+    {
+      "step": "OBSERVE",
+      "detail": "3/3 wafers defective; signature NOVEL (p=0.0, novelty=0.981)"
+    },
+    {
+      "step": "HYPOTHESISE",
+      "detail": "INSP-11 excluded: detection is not cause"
+    },
+    {
+      "step": "HYPOTHESISE",
+      "detail": "testing CVD-03A(CVD_OX), LITHO-04A(LITHO_M1), ETCH-07B(ETCH_POLY), CVD-04A(CVD_SPACER)"
+    },
+    {
+      "step": "RE-EVALUATE",
+      "detail": "loop 1: leading ETCH-07B (0.94) - cohort of 37 lots: signature match 0.00x baseline, drift z=22.3, yield delta -7.1 pts (WEAK)"
+    },
+    {
+      "step": "HYPOTHESISE",
+      "detail": "testing ETCH-09B(ETCH_SPACER), LITHO-04A(LITHO_CT), ETCH-05B(ETCH_CT), CVD-03B(CVD_ILD)"
+    },
+    {
+      "step": "RE-EVALUATE",
+      "detail": "loop 2: leading ETCH-05B (0.32) - cohort of 37 lots: signature match 0.00x baseline, drift z=23.9, yield delta -5.0 pts (WEAK)"
+    },
+    {
+      "step": "HYPOTHESISE",
+      "detail": "testing CMP-02B(CMP_ILD), LITHO-03A(LITHO_V1), ETCH-09A(ETCH_V1), CMP-01A(CMP_W)"
+    },
+    {
+      "step": "RE-EVALUATE",
+      "detail": "loop 3: leading ETCH-05B (0.24) - cohort of 37 lots: signature match 0.00x baseline, drift z=23.9, yield delta -5.0 pts (WEAK)"
+    },
+    {
+      "step": "RETRIEVE",
+      "detail": "SOP-GEN-900.1"
+    },
+    {
+      "step": "DRAFT",
+      "detail": "8D drafted, root ETCH-05B, status PENDING_APPROVAL"
+    }
+  ],
+  "dossier": {
+    "case_id": "EXC-2026-1207-0009",
+    "d2_problem": "Lot lot2695: 3 of 3 wafers show signature NOVEL (p=0.0, edge ratio 0.522). Leading upstream suspect ETCH-05B: cohort of 37 lots: signature match 0.00x baseline, drift z=23.9, yield delta -5.0 pts (WEAK). Evidence is not yet sufficient to confirm this cause.",
+    "d3_containment": [
+      {
+        "action": "ENGINEER_REVIEW",
+        "target": "lot2695",
+        "rationale": "pattern matches no known signature"
+      }
+    ],
+    "d4_root_cause": {
+      "chamber_id": "ETCH-05B",
+      "module": "ETCH",
+      "confidence": 0.2408,
+      "evidence": "unknown (novel pattern); cohort of 37 lots: signature match 0.00x baseline, drift z=23.9, yield delta -5.0 pts (WEAK)"
+    },
+    "falsified_hypotheses": [
+      {
+        "chamber_id": "ETCH-07B",
+        "module": "ETCH",
+        "evidence": "cohort of 37 lots: signature match 0.00x baseline, drift z=22.3, yield delta -7.1 pts (WEAK)"
+      },
+      {
+        "chamber_id": "ETCH-09B",
+        "module": "ETCH",
+        "evidence": "cohort of 33 lots: signature match 0.00x baseline, drift z=23.6, yield delta -12.4 pts (WEAK)"
+      },
+      {
+        "chamber_id": "ETCH-09A",
+        "module": "ETCH",
+        "evidence": "cohort of 27 lots: signature match 0.00x baseline, drift z=24.3, yield delta -2.4 pts (WEAK)"
+      },
+      {
+        "chamber_id": "LITHO-04A",
+        "module": "LITHO",
+        "evidence": "cohort of 47 lots: signature match 0.00x baseline, drift z=0.6, yield delta -6.8 pts (NONE)"
+      },
+      {
+        "chamber_id": "CVD-03B",
+        "module": "CVD",
+        "evidence": "cohort of 52 lots: signature match 0.00x baseline, drift z=0.7, yield delta -6.0 pts (NONE)"
+      }
+    ],
+    "d5_corrective": [
+      "Verify sensor traces on ETCH-05B before releasing the chamber",
+      "Re-run a monitor wafer and compare the failure map"
+    ],
+    "citations": [
+      "SOP-GEN-900.1"
+    ],
+    "ranked_chambers": [
+      "ETCH-05B",
+      "ETCH-07B",
+      "ETCH-09A",
+      "ETCH-09B",
+      "CVD-03B",
+      "LITHO-04A",
+      "CVD-03A",
+      "CMP-02B",
+      "CVD-04A",
+      "LITHO-03A",
+      "CMP-01A"
+    ],
+    "mode": "RULE",
+    "status": "PENDING_APPROVAL"
+  }
+}

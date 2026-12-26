@@ -1,0 +1,9 @@
+{
+  "telemetry_rows_mb_before": 1935.5232660000004,
+  "telemetry_rows_mb_after": 732.934796,
+  "memory_saving": 0.6213247296609867,
+  "merge_unmatched": 0.0,
+  "merge_rows": 129144.0,
+  "polar_seconds": 174.26212210000085,
+  "telemetry_seconds": 94.69402460000128
+}

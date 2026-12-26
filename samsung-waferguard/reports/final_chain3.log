@@ -1,0 +1,376 @@
+== perf
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights:   1%|          | 1/103 [00:00<00:22,  4.44it/s]Loading weights:  17%|█▋        | 18/103 [00:00<00:01, 67.81it/s]Loading weights: 100%|██████████| 103/103 [00:00<00:00, 303.16it/s]
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-12-25 17:32:01 [warning  ] over_budget                    budget=750 function=VisionService.analyze_ids ms=16404.1
+2026-12-25 17:32:35 [warning  ] over_budget                    budget=150 function=HybridRetriever.search ms=1657.9
+2026-12-25 17:32:47 [warning  ] over_budget                    budget=750 function=VisionService.analyze_ids ms=9653.0
+2026-12-25 17:32:47 [warning  ] over_budget                    budget=750 function=VisionService.analyze_ids ms=9719.1
+2026-12-25 17:32:47 [warning  ] over_budget                    budget=750 function=VisionService.analyze_ids ms=9901.3
+2026-12-25 17:32:47 [warning  ] over_budget                    budget=750 function=VisionService.analyze_ids ms=9961.1
+2026-12-25 17:32:47 [warning  ] over_budget                    budget=750 function=VisionService.analyze_ids ms=10013.3
+2026-12-25 17:32:47 [warning  ] over_budget                    budget=750 function=VisionService.analyze_ids ms=10049.1
+2026-12-25 17:32:47 [warning  ] over_budget                    budget=750 function=VisionService.analyze_ids ms=10048.7
+2026-12-25 17:32:47 [warning  ] over_budget                    budget=750 function=VisionService.analyze_ids ms=9999.4
+2026-12-25 17:32:47 [warning  ] over_budget                    budget=750 function=VisionService.analyze_ids ms=10019.8
+2026-12-25 17:32:47 [warning  ] over_budget                    budget=750 function=VisionService.analyze_ids ms=9995.1
+2026-12-25 17:32:47 [warning  ] over_budget                    budget=750 function=VisionService.analyze_ids ms=10036.3
+2026-12-25 17:32:47 [warning  ] over_budget                    budget=750 function=VisionService.analyze_ids ms=10052.5
+E:\INTERNMO\Samsung WaferGuard\samsung-waferguard\waferguard\agent\graph.py:215: UserWarning: Discarding nonzero nanoseconds in conversion.
+  row["mid_ts"].to_pydatetime(),
+E:\INTERNMO\Samsung WaferGuard\samsung-waferguard\waferguard\agent\graph.py:215: UserWarning: Discarding nonzero nanoseconds in conversion.
+  row["mid_ts"].to_pydatetime(),
+E:\INTERNMO\Samsung WaferGuard\samsung-waferguard\waferguard\agent\graph.py:215: UserWarning: Discarding nonzero nanoseconds in conversion.
+  row["mid_ts"].to_pydatetime(),
+E:\INTERNMO\Samsung WaferGuard\samsung-waferguard\waferguard\agent\graph.py:215: UserWarning: Discarding nonzero nanoseconds in conversion.
+  row["mid_ts"].to_pydatetime(),
+E:\INTERNMO\Samsung WaferGuard\samsung-waferguard\waferguard\agent\graph.py:215: UserWarning: Discarding nonzero nanoseconds in conversion.
+  row["mid_ts"].to_pydatetime(),
+E:\INTERNMO\Samsung WaferGuard\samsung-waferguard\waferguard\agent\graph.py:215: UserWarning: Discarding nonzero nanoseconds in conversion.
+  row["mid_ts"].to_pydatetime(),
+E:\INTERNMO\Samsung WaferGuard\samsung-waferguard\waferguard\agent\graph.py:215: UserWarning: Discarding nonzero nanoseconds in conversion.
+  row["mid_ts"].to_pydatetime(),
+2026-12-25 17:32:49 [warning  ] over_budget                    budget=750 function=VisionService.analyze_ids ms=1830.5
+2026-12-25 17:32:49 [warning  ] over_budget                    budget=750 function=VisionService.analyze_ids ms=1562.1
+E:\INTERNMO\Samsung WaferGuard\samsung-waferguard\waferguard\agent\graph.py:215: UserWarning: Discarding nonzero nanoseconds in conversion.
+  row["mid_ts"].to_pydatetime(),
+E:\INTERNMO\Samsung WaferGuard\samsung-waferguard\waferguard\agent\graph.py:215: UserWarning: Discarding nonzero nanoseconds in conversion.
+  row["mid_ts"].to_pydatetime(),
+2026-12-25 17:32:49 [warning  ] over_budget                    budget=750 function=VisionService.analyze_ids ms=1668.8
+2026-12-25 17:32:49 [warning  ] over_budget                    budget=750 function=VisionService.analyze_ids ms=1687.7
+E:\INTERNMO\Samsung WaferGuard\samsung-waferguard\waferguard\agent\graph.py:215: UserWarning: Discarding nonzero nanoseconds in conversion.
+  row["mid_ts"].to_pydatetime(),
+2026-12-25 17:32:49 [warning  ] over_budget                    budget=750 function=VisionService.analyze_ids ms=1832.4
+E:\INTERNMO\Samsung WaferGuard\samsung-waferguard\waferguard\agent\graph.py:215: UserWarning: Discarding nonzero nanoseconds in conversion.
+  row["mid_ts"].to_pydatetime(),
+2026-12-25 17:32:49 [warning  ] over_budget                    budget=750 function=VisionService.analyze_ids ms=2005.4
+E:\INTERNMO\Samsung WaferGuard\samsung-waferguard\waferguard\agent\graph.py:215: UserWarning: Discarding nonzero nanoseconds in conversion.
+  row["mid_ts"].to_pydatetime(),
+2026-12-25 17:32:49 [warning  ] over_budget                    budget=750 function=VisionService.analyze_ids ms=1944.7
+2026-12-25 17:32:49 [warning  ] over_budget                    budget=750 function=VisionService.analyze_ids ms=1994.7
+E:\INTERNMO\Samsung WaferGuard\samsung-waferguard\waferguard\agent\graph.py:215: UserWarning: Discarding nonzero nanoseconds in conversion.
+  row["mid_ts"].to_pydatetime(),
+E:\INTERNMO\Samsung WaferGuard\samsung-waferguard\waferguard\agent\graph.py:215: UserWarning: Discarding nonzero nanoseconds in conversion.
+  row["mid_ts"].to_pydatetime(),
+E:\INTERNMO\Samsung WaferGuard\samsung-waferguard\waferguard\agent\graph.py:215: UserWarning: Discarding nonzero nanoseconds in conversion.
+  row["mid_ts"].to_pydatetime(),
+E:\INTERNMO\Samsung WaferGuard\samsung-waferguard\waferguard\agent\graph.py:215: UserWarning: Discarding nonzero nanoseconds in conversion.
+  row["mid_ts"].to_pydatetime(),
+E:\INTERNMO\Samsung WaferGuard\samsung-waferguard\waferguard\agent\graph.py:215: UserWarning: Discarding nonzero nanoseconds in conversion.
+  row["mid_ts"].to_pydatetime(),
+E:\INTERNMO\Samsung WaferGuard\samsung-waferguard\waferguard\agent\graph.py:215: UserWarning: Discarding nonzero nanoseconds in conversion.
+  row["mid_ts"].to_pydatetime(),
+E:\INTERNMO\Samsung WaferGuard\samsung-waferguard\waferguard\agent\graph.py:215: UserWarning: Discarding nonzero nanoseconds in conversion.
+  row["mid_ts"].to_pydatetime(),
+E:\INTERNMO\Samsung WaferGuard\samsung-waferguard\waferguard\agent\graph.py:215: UserWarning: Discarding nonzero nanoseconds in conversion.
+  row["mid_ts"].to_pydatetime(),
+E:\INTERNMO\Samsung WaferGuard\samsung-waferguard\waferguard\agent\graph.py:215: UserWarning: Discarding nonzero nanoseconds in conversion.
+  row["mid_ts"].to_pydatetime(),
+2026-12-25 17:32:52 [warning  ] over_budget                    budget=400 function=ParquetTelemetryStore.cohort ms=3303.5
+2026-12-25 17:32:52 [warning  ] over_budget                    budget=400 function=ToolBox.query_upstream_chamber_cohort ms=3303.9
+2026-12-25 17:32:52 [warning  ] over_budget                    budget=400 function=ParquetTelemetryStore.cohort ms=3467.4
+2026-12-25 17:32:52 [warning  ] over_budget                    budget=400 function=ToolBox.query_upstream_chamber_cohort ms=3471.3
+2026-12-25 17:32:52 [warning  ] over_budget                    budget=400 function=ParquetTelemetryStore.cohort ms=3482.8
+2026-12-25 17:32:52 [warning  ] over_budget                    budget=400 function=ToolBox.query_upstream_chamber_cohort ms=3488.0
+2026-12-25 17:32:52 [warning  ] over_budget                    budget=400 function=ParquetTelemetryStore.cohort ms=2473.4
+2026-12-25 17:32:52 [warning  ] over_budget                    budget=400 function=ToolBox.query_upstream_chamber_cohort ms=2478.0
+2026-12-25 17:32:52 [warning  ] over_budget                    budget=400 function=ParquetTelemetryStore.cohort ms=2494.4
+2026-12-25 17:32:52 [warning  ] over_budget                    budget=400 function=ToolBox.query_upstream_chamber_cohort ms=2495.9
+2026-12-25 17:32:52 [warning  ] over_budget                    budget=400 function=ParquetTelemetryStore.cohort ms=2507.5
+2026-12-25 17:32:52 [warning  ] over_budget                    budget=400 function=ToolBox.query_upstream_chamber_cohort ms=2508.1
+2026-12-25 17:32:52 [warning  ] over_budget                    budget=400 function=ParquetTelemetryStore.cohort ms=2511.0
+2026-12-25 17:32:52 [warning  ] over_budget                    budget=400 function=ToolBox.query_upstream_chamber_cohort ms=2511.5
+2026-12-25 17:32:52 [warning  ] over_budget                    budget=400 function=ParquetTelemetryStore.cohort ms=3544.3
+2026-12-25 17:32:52 [warning  ] over_budget                    budget=400 function=ToolBox.query_upstream_chamber_cohort ms=3546.0
+2026-12-25 17:32:52 [warning  ] over_budget                    budget=400 function=ParquetTelemetryStore.cohort ms=2516.0
+2026-12-25 17:32:52 [warning  ] over_budget                    budget=400 function=ToolBox.query_upstream_chamber_cohort ms=2516.3
+2026-12-25 17:32:52 [warning  ] over_budget                    budget=400 function=ParquetTelemetryStore.cohort ms=2520.5
+2026-12-25 17:32:52 [warning  ] over_budget                    budget=400 function=ToolBox.query_upstream_chamber_cohort ms=2521.4
+2026-12-25 17:32:52 [warning  ] over_budget                    budget=400 function=ParquetTelemetryStore.cohort ms=2524.0
+2026-12-25 17:32:52 [warning  ] over_budget                    budget=400 function=ToolBox.query_upstream_chamber_cohort ms=2524.6
+2026-12-25 17:32:52 [warning  ] over_budget                    budget=400 function=ParquetTelemetryStore.cohort ms=2534.3
+2026-12-25 17:32:52 [warning  ] over_budget                    budget=400 function=ToolBox.query_upstream_chamber_cohort ms=2534.6
+2026-12-25 17:32:52 [warning  ] over_budget                    budget=400 function=ParquetTelemetryStore.cohort ms=2754.4
+2026-12-25 17:32:52 [warning  ] over_budget                    budget=400 function=ToolBox.query_upstream_chamber_cohort ms=2755.6
+2026-12-25 17:32:52 [warning  ] over_budget                    budget=400 function=ParquetTelemetryStore.cohort ms=2778.4
+2026-12-25 17:32:52 [warning  ] over_budget                    budget=400 function=ToolBox.query_upstream_chamber_cohort ms=2778.9
+2026-12-25 17:32:52 [warning  ] over_budget                    budget=400 function=ParquetTelemetryStore.cohort ms=2926.7
+2026-12-25 17:32:52 [warning  ] over_budget                    budget=400 function=ToolBox.query_upstream_chamber_cohort ms=2928.9
+2026-12-25 17:32:52 [warning  ] over_budget                    budget=400 function=ParquetTelemetryStore.cohort ms=2931.3
+2026-12-25 17:32:52 [warning  ] over_budget                    budget=400 function=ToolBox.query_upstream_chamber_cohort ms=2931.6
+2026-12-25 17:32:52 [warning  ] over_budget                    budget=400 function=ParquetTelemetryStore.cohort ms=3102.8
+2026-12-25 17:32:52 [warning  ] over_budget                    budget=400 function=ToolBox.query_upstream_chamber_cohort ms=3103.3
+2026-12-25 17:32:53 [warning  ] over_budget                    budget=400 function=ParquetTelemetryStore.cohort ms=3273.3
+2026-12-25 17:32:53 [warning  ] over_budget                    budget=400 function=ToolBox.query_upstream_chamber_cohort ms=3274.0
+2026-12-25 17:32:53 [warning  ] over_budget                    budget=400 function=ParquetTelemetryStore.cohort ms=3296.6
+2026-12-25 17:32:53 [warning  ] over_budget                    budget=400 function=ToolBox.query_upstream_chamber_cohort ms=3301.4
+2026-12-25 17:32:53 [warning  ] over_budget                    budget=400 function=ParquetTelemetryStore.cohort ms=3316.8
+2026-12-25 17:32:53 [warning  ] over_budget                    budget=400 function=ToolBox.query_upstream_chamber_cohort ms=3318.0
+2026-12-25 17:32:53 [warning  ] over_budget                    budget=400 function=ParquetTelemetryStore.cohort ms=3329.7
+2026-12-25 17:32:53 [warning  ] over_budget                    budget=400 function=ToolBox.query_upstream_chamber_cohort ms=3330.8
+2026-12-25 17:32:53 [warning  ] over_budget                    budget=400 function=ParquetTelemetryStore.cohort ms=3342.6
+2026-12-25 17:32:53 [warning  ] over_budget                    budget=400 function=ToolBox.query_upstream_chamber_cohort ms=3343.5
+2026-12-25 17:32:53 [warning  ] over_budget                    budget=400 function=ParquetTelemetryStore.cohort ms=3362.0
+2026-12-25 17:32:53 [warning  ] over_budget                    budget=400 function=ToolBox.query_upstream_chamber_cohort ms=3369.8
+2026-12-25 17:32:53 [warning  ] over_budget                    budget=400 function=ParquetTelemetryStore.cohort ms=3379.0
+2026-12-25 17:32:53 [warning  ] over_budget                    budget=400 function=ToolBox.query_upstream_chamber_cohort ms=3379.9
+2026-12-25 17:32:53 [warning  ] over_budget                    budget=400 function=ParquetTelemetryStore.cohort ms=3394.5
+2026-12-25 17:32:53 [warning  ] over_budget                    budget=400 function=ToolBox.query_upstream_chamber_cohort ms=3397.9
+2026-12-25 17:32:53 [warning  ] over_budget                    budget=400 function=ParquetTelemetryStore.cohort ms=3440.4
+2026-12-25 17:32:53 [warning  ] over_budget                    budget=400 function=ToolBox.query_upstream_chamber_cohort ms=3444.6
+2026-12-25 17:32:53 [warning  ] over_budget                    budget=400 function=ParquetTelemetryStore.cohort ms=3454.8
+2026-12-25 17:32:53 [warning  ] over_budget                    budget=400 function=ToolBox.query_upstream_chamber_cohort ms=3455.6
+2026-12-25 17:32:53 [warning  ] over_budget                    budget=400 function=ParquetTelemetryStore.cohort ms=3464.8
+2026-12-25 17:32:53 [warning  ] over_budget                    budget=400 function=ToolBox.query_upstream_chamber_cohort ms=3467.3
+2026-12-25 17:32:53 [warning  ] over_budget                    budget=400 function=ParquetTelemetryStore.cohort ms=3483.3
+2026-12-25 17:32:53 [warning  ] over_budget                    budget=400 function=ToolBox.query_upstream_chamber_cohort ms=3485.6
+2026-12-25 17:32:53 [warning  ] over_budget                    budget=400 function=ParquetTelemetryStore.cohort ms=3725.4
+2026-12-25 17:32:53 [warning  ] over_budget                    budget=400 function=ToolBox.query_upstream_chamber_cohort ms=3730.8
+2026-12-25 17:32:53 [warning  ] over_budget                    budget=400 function=ParquetTelemetryStore.cohort ms=3750.0
+2026-12-25 17:32:53 [warning  ] over_budget                    budget=400 function=ToolBox.query_upstream_chamber_cohort ms=3756.8
+2026-12-25 17:32:53 [warning  ] over_budget                    budget=400 function=ParquetTelemetryStore.cohort ms=3792.5
+2026-12-25 17:32:53 [warning  ] over_budget                    budget=400 function=ToolBox.query_upstream_chamber_cohort ms=3801.2
+2026-12-25 17:32:53 [warning  ] over_budget                    budget=400 function=ParquetTelemetryStore.cohort ms=3800.6
+2026-12-25 17:32:53 [warning  ] over_budget                    budget=400 function=ToolBox.query_upstream_chamber_cohort ms=3801.2
+2026-12-25 17:32:53 [warning  ] over_budget                    budget=400 function=ParquetTelemetryStore.cohort ms=3817.9
+2026-12-25 17:32:53 [warning  ] over_budget                    budget=400 function=ToolBox.query_upstream_chamber_cohort ms=3820.6
+2026-12-25 17:32:53 [warning  ] over_budget                    budget=400 function=ParquetTelemetryStore.cohort ms=3841.3
+2026-12-25 17:32:53 [warning  ] over_budget                    budget=400 function=ToolBox.query_upstream_chamber_cohort ms=3842.3
+2026-12-25 17:32:53 [warning  ] over_budget                    budget=400 function=ParquetTelemetryStore.cohort ms=3848.4
+2026-12-25 17:32:53 [warning  ] over_budget                    budget=400 function=ToolBox.query_upstream_chamber_cohort ms=3851.9
+2026-12-25 17:32:53 [warning  ] over_budget                    budget=400 function=ParquetTelemetryStore.cohort ms=3860.8
+2026-12-25 17:32:53 [warning  ] over_budget                    budget=400 function=ToolBox.query_upstream_chamber_cohort ms=3862.8
+2026-12-25 17:32:53 [warning  ] over_budget                    budget=400 function=ParquetTelemetryStore.cohort ms=3875.3
+2026-12-25 17:32:53 [warning  ] over_budget                    budget=400 function=ToolBox.query_upstream_chamber_cohort ms=3876.8
+2026-12-25 17:32:53 [warning  ] over_budget                    budget=400 function=ParquetTelemetryStore.cohort ms=3880.5
+2026-12-25 17:32:53 [warning  ] over_budget                    budget=400 function=ToolBox.query_upstream_chamber_cohort ms=3881.1
+2026-12-25 17:32:53 [warning  ] over_budget                    budget=400 function=ParquetTelemetryStore.cohort ms=4007.6
+2026-12-25 17:32:53 [warning  ] over_budget                    budget=400 function=ToolBox.query_upstream_chamber_cohort ms=4008.8
+2026-12-25 17:32:53 [warning  ] over_budget                    budget=400 function=ParquetTelemetryStore.cohort ms=4062.1
+2026-12-25 17:32:53 [warning  ] over_budget                    budget=400 function=ToolBox.query_upstream_chamber_cohort ms=4065.9
+2026-12-25 17:32:53 [warning  ] over_budget                    budget=400 function=ParquetTelemetryStore.cohort ms=4083.2
+2026-12-25 17:32:53 [warning  ] over_budget                    budget=400 function=ToolBox.query_upstream_chamber_cohort ms=4085.0
+2026-12-25 17:32:53 [warning  ] over_budget                    budget=400 function=ParquetTelemetryStore.cohort ms=4092.9
+2026-12-25 17:32:53 [warning  ] over_budget                    budget=400 function=ToolBox.query_upstream_chamber_cohort ms=4094.2
+2026-12-25 17:32:53 [warning  ] over_budget                    budget=400 function=ParquetTelemetryStore.cohort ms=4129.2
+2026-12-25 17:32:53 [warning  ] over_budget                    budget=400 function=ToolBox.query_upstream_chamber_cohort ms=4132.0
+2026-12-25 17:32:53 [warning  ] over_budget                    budget=400 function=ParquetTelemetryStore.cohort ms=4170.2
+2026-12-25 17:32:53 [warning  ] over_budget                    budget=400 function=ToolBox.query_upstream_chamber_cohort ms=4173.4
+2026-12-25 17:32:53 [warning  ] over_budget                    budget=400 function=ParquetTelemetryStore.cohort ms=4184.6
+2026-12-25 17:32:53 [warning  ] over_budget                    budget=400 function=ToolBox.query_upstream_chamber_cohort ms=4185.6
+2026-12-25 17:32:53 [warning  ] over_budget                    budget=400 function=ParquetTelemetryStore.cohort ms=4191.9
+2026-12-25 17:32:53 [warning  ] over_budget                    budget=400 function=ToolBox.query_upstream_chamber_cohort ms=4193.7
+2026-12-25 17:32:54 [warning  ] over_budget                    budget=400 function=ParquetTelemetryStore.cohort ms=4215.3
+2026-12-25 17:32:54 [warning  ] over_budget                    budget=400 function=ToolBox.query_upstream_chamber_cohort ms=4216.2
+2026-12-25 17:32:54 [warning  ] over_budget                    budget=400 function=ParquetTelemetryStore.cohort ms=4255.4
+2026-12-25 17:32:54 [warning  ] over_budget                    budget=400 function=ToolBox.query_upstream_chamber_cohort ms=4257.0
+2026-12-25 17:32:54 [warning  ] over_budget                    budget=400 function=ParquetTelemetryStore.cohort ms=4318.8
+2026-12-25 17:32:54 [warning  ] over_budget                    budget=400 function=ToolBox.query_upstream_chamber_cohort ms=4320.3
+2026-12-25 17:32:54 [warning  ] over_budget                    budget=400 function=ParquetTelemetryStore.cohort ms=4321.1
+2026-12-25 17:32:54 [warning  ] over_budget                    budget=400 function=ToolBox.query_upstream_chamber_cohort ms=4321.7
+2026-12-25 17:32:54 [warning  ] over_budget                    budget=400 function=ParquetTelemetryStore.cohort ms=4406.8
+2026-12-25 17:32:54 [warning  ] over_budget                    budget=400 function=ToolBox.query_upstream_chamber_cohort ms=4407.9
+2026-12-25 17:32:54 [warning  ] over_budget                    budget=400 function=ParquetTelemetryStore.cohort ms=4460.4
+2026-12-25 17:32:54 [warning  ] over_budget                    budget=400 function=ToolBox.query_upstream_chamber_cohort ms=4460.7
+2026-12-25 17:32:54 [warning  ] over_budget                    budget=400 function=ParquetTelemetryStore.cohort ms=4538.9
+2026-12-25 17:32:54 [warning  ] over_budget                    budget=400 function=ToolBox.query_upstream_chamber_cohort ms=4539.8
+2026-12-25 17:32:54 [warning  ] over_budget                    budget=400 function=ParquetTelemetryStore.cohort ms=4585.5
+2026-12-25 17:32:54 [warning  ] over_budget                    budget=400 function=ToolBox.query_upstream_chamber_cohort ms=4586.0
+2026-12-25 17:32:54 [warning  ] over_budget                    budget=400 function=ParquetTelemetryStore.cohort ms=4594.9
+2026-12-25 17:32:54 [warning  ] over_budget                    budget=400 function=ToolBox.query_upstream_chamber_cohort ms=4595.4
+2026-12-25 17:32:54 [warning  ] over_budget                    budget=400 function=ParquetTelemetryStore.cohort ms=4605.5
+2026-12-25 17:32:54 [warning  ] over_budget                    budget=400 function=ToolBox.query_upstream_chamber_cohort ms=4608.6
+2026-12-25 17:32:54 [warning  ] over_budget                    budget=400 function=ParquetTelemetryStore.cohort ms=4640.2
+2026-12-25 17:32:54 [warning  ] over_budget                    budget=400 function=ToolBox.query_upstream_chamber_cohort ms=4643.1
+2026-12-25 17:32:54 [warning  ] over_budget                    budget=400 function=ParquetTelemetryStore.cohort ms=4660.8
+2026-12-25 17:32:54 [warning  ] over_budget                    budget=400 function=ToolBox.query_upstream_chamber_cohort ms=4661.2
+2026-12-25 17:32:54 [warning  ] over_budget                    budget=400 function=ParquetTelemetryStore.cohort ms=4708.9
+2026-12-25 17:32:54 [warning  ] over_budget                    budget=400 function=ToolBox.query_upstream_chamber_cohort ms=4709.2
+2026-12-25 17:32:54 [warning  ] over_budget                    budget=400 function=ParquetTelemetryStore.cohort ms=4806.5
+2026-12-25 17:32:54 [warning  ] over_budget                    budget=400 function=ToolBox.query_upstream_chamber_cohort ms=4808.1
+2026-12-25 17:32:54 [warning  ] over_budget                    budget=400 function=ParquetTelemetryStore.cohort ms=4833.5
+2026-12-25 17:32:54 [warning  ] over_budget                    budget=400 function=ToolBox.query_upstream_chamber_cohort ms=4835.0
+2026-12-25 17:32:54 [warning  ] over_budget                    budget=400 function=ParquetTelemetryStore.cohort ms=4870.2
+2026-12-25 17:32:54 [warning  ] over_budget                    budget=400 function=ToolBox.query_upstream_chamber_cohort ms=4871.8
+2026-12-25 17:32:54 [warning  ] over_budget                    budget=400 function=ParquetTelemetryStore.cohort ms=5047.0
+2026-12-25 17:32:54 [warning  ] over_budget                    budget=400 function=ToolBox.query_upstream_chamber_cohort ms=5050.8
+2026-12-25 17:32:54 [warning  ] over_budget                    budget=400 function=ParquetTelemetryStore.cohort ms=5059.6
+2026-12-25 17:32:54 [warning  ] over_budget                    budget=400 function=ToolBox.query_upstream_chamber_cohort ms=5060.1
+2026-12-25 17:32:54 [warning  ] over_budget                    budget=400 function=ParquetTelemetryStore.cohort ms=5081.4
+2026-12-25 17:32:54 [warning  ] over_budget                    budget=400 function=ToolBox.query_upstream_chamber_cohort ms=5086.5
+2026-12-25 17:32:54 [warning  ] over_budget                    budget=400 function=ParquetTelemetryStore.cohort ms=5100.9
+2026-12-25 17:32:54 [warning  ] over_budget                    budget=400 function=ToolBox.query_upstream_chamber_cohort ms=5107.0
+2026-12-25 17:32:54 [warning  ] over_budget                    budget=400 function=ParquetTelemetryStore.cohort ms=5141.0
+2026-12-25 17:32:54 [warning  ] over_budget                    budget=400 function=ToolBox.query_upstream_chamber_cohort ms=5144.7
+2026-12-25 17:32:54 [warning  ] over_budget                    budget=400 function=ParquetTelemetryStore.cohort ms=5148.9
+2026-12-25 17:32:54 [warning  ] over_budget                    budget=400 function=ToolBox.query_upstream_chamber_cohort ms=5149.1
+2026-12-25 17:32:54 [warning  ] over_budget                    budget=400 function=ParquetTelemetryStore.cohort ms=5159.6
+2026-12-25 17:32:54 [warning  ] over_budget                    budget=400 function=ToolBox.query_upstream_chamber_cohort ms=5162.1
+2026-12-25 17:32:54 [warning  ] over_budget                    budget=400 function=ParquetTelemetryStore.cohort ms=4906.2
+2026-12-25 17:32:54 [warning  ] over_budget                    budget=400 function=ToolBox.query_upstream_chamber_cohort ms=4908.6
+2026-12-25 17:32:54 [warning  ] over_budget                    budget=400 function=ParquetTelemetryStore.cohort ms=4913.3
+2026-12-25 17:32:54 [warning  ] over_budget                    budget=400 function=ToolBox.query_upstream_chamber_cohort ms=4914.2
+2026-12-25 17:32:54 [warning  ] over_budget                    budget=400 function=ParquetTelemetryStore.cohort ms=5184.1
+2026-12-25 17:32:54 [warning  ] over_budget                    budget=400 function=ToolBox.query_upstream_chamber_cohort ms=5186.1
+2026-12-25 17:32:54 [warning  ] over_budget                    budget=400 function=ParquetTelemetryStore.cohort ms=4925.5
+2026-12-25 17:32:54 [warning  ] over_budget                    budget=400 function=ToolBox.query_upstream_chamber_cohort ms=4926.0
+2026-12-25 17:32:54 [warning  ] over_budget                    budget=400 function=ParquetTelemetryStore.cohort ms=4928.8
+2026-12-25 17:32:54 [warning  ] over_budget                    budget=400 function=ToolBox.query_upstream_chamber_cohort ms=4929.2
+2026-12-25 17:32:55 [warning  ] over_budget                    budget=400 function=ParquetTelemetryStore.cohort ms=4999.6
+2026-12-25 17:32:55 [warning  ] over_budget                    budget=400 function=ToolBox.query_upstream_chamber_cohort ms=5000.1
+2026-12-25 17:32:55 [warning  ] over_budget                    budget=400 function=ParquetTelemetryStore.cohort ms=5014.1
+2026-12-25 17:32:55 [warning  ] over_budget                    budget=400 function=ToolBox.query_upstream_chamber_cohort ms=5016.8
+2026-12-25 17:32:55 [warning  ] over_budget                    budget=400 function=ParquetTelemetryStore.cohort ms=5175.8
+2026-12-25 17:32:55 [warning  ] over_budget                    budget=400 function=ToolBox.query_upstream_chamber_cohort ms=5176.5
+2026-12-25 17:32:55 [warning  ] over_budget                    budget=400 function=ParquetTelemetryStore.cohort ms=5202.4
+2026-12-25 17:32:55 [warning  ] over_budget                    budget=400 function=ToolBox.query_upstream_chamber_cohort ms=5204.1
+2026-12-25 17:32:55 [warning  ] over_budget                    budget=400 function=ParquetTelemetryStore.cohort ms=5221.8
+2026-12-25 17:32:55 [warning  ] over_budget                    budget=400 function=ToolBox.query_upstream_chamber_cohort ms=5228.5
+2026-12-25 17:32:55 [warning  ] over_budget                    budget=400 function=ParquetTelemetryStore.cohort ms=5235.8
+2026-12-25 17:32:55 [warning  ] over_budget                    budget=400 function=ToolBox.query_upstream_chamber_cohort ms=5238.8
+2026-12-25 17:32:55 [warning  ] over_budget                    budget=400 function=ParquetTelemetryStore.cohort ms=5252.9
+2026-12-25 17:32:55 [warning  ] over_budget                    budget=400 function=ToolBox.query_upstream_chamber_cohort ms=5253.4
+2026-12-25 17:32:55 [warning  ] over_budget                    budget=400 function=ParquetTelemetryStore.cohort ms=5290.3
+2026-12-25 17:32:55 [warning  ] over_budget                    budget=400 function=ToolBox.query_upstream_chamber_cohort ms=5291.5
+2026-12-25 17:32:55 [warning  ] over_budget                    budget=400 function=ParquetTelemetryStore.cohort ms=5307.5
+2026-12-25 17:32:55 [warning  ] over_budget                    budget=400 function=ToolBox.query_upstream_chamber_cohort ms=5308.4
+2026-12-25 17:32:55 [warning  ] over_budget                    budget=400 function=ParquetTelemetryStore.cohort ms=5324.4
+2026-12-25 17:32:55 [warning  ] over_budget                    budget=400 function=ToolBox.query_upstream_chamber_cohort ms=5324.9
+2026-12-25 17:32:55 [warning  ] over_budget                    budget=400 function=ParquetTelemetryStore.cohort ms=5546.3
+2026-12-25 17:32:55 [warning  ] over_budget                    budget=400 function=ToolBox.query_upstream_chamber_cohort ms=5546.6
+2026-12-25 17:32:55 [warning  ] over_budget                    budget=400 function=ParquetTelemetryStore.cohort ms=5631.8
+2026-12-25 17:32:55 [warning  ] over_budget                    budget=400 function=ToolBox.query_upstream_chamber_cohort ms=5632.1
+2026-12-25 17:32:55 [warning  ] over_budget                    budget=400 function=ParquetTelemetryStore.cohort ms=5772.5
+2026-12-25 17:32:55 [warning  ] over_budget                    budget=400 function=ToolBox.query_upstream_chamber_cohort ms=5773.4
+2026-12-25 17:32:55 [warning  ] over_budget                    budget=400 function=ParquetTelemetryStore.cohort ms=5781.6
+2026-12-25 17:32:55 [warning  ] over_budget                    budget=400 function=ToolBox.query_upstream_chamber_cohort ms=5786.2
+2026-12-25 17:32:55 [warning  ] over_budget                    budget=400 function=ParquetTelemetryStore.cohort ms=5796.8
+2026-12-25 17:32:55 [warning  ] over_budget                    budget=400 function=ToolBox.query_upstream_chamber_cohort ms=5801.2
+2026-12-25 17:32:55 [warning  ] over_budget                    budget=400 function=ParquetTelemetryStore.cohort ms=5811.4
+2026-12-25 17:32:55 [warning  ] over_budget                    budget=400 function=ToolBox.query_upstream_chamber_cohort ms=5816.0
+2026-12-25 17:32:55 [warning  ] over_budget                    budget=400 function=ParquetTelemetryStore.cohort ms=5823.6
+2026-12-25 17:32:55 [warning  ] over_budget                    budget=400 function=ToolBox.query_upstream_chamber_cohort ms=5825.9
+2026-12-25 17:32:55 [warning  ] over_budget                    budget=400 function=ParquetTelemetryStore.cohort ms=5845.5
+2026-12-25 17:32:55 [warning  ] over_budget                    budget=400 function=ToolBox.query_upstream_chamber_cohort ms=5846.4
+2026-12-25 17:32:55 [warning  ] over_budget                    budget=400 function=ParquetTelemetryStore.cohort ms=5854.0
+2026-12-25 17:32:55 [warning  ] over_budget                    budget=400 function=ToolBox.query_upstream_chamber_cohort ms=5855.3
+2026-12-25 17:32:56 [warning  ] over_budget                    budget=400 function=ParquetTelemetryStore.cohort ms=5969.4
+2026-12-25 17:32:56 [warning  ] over_budget                    budget=400 function=ToolBox.query_upstream_chamber_cohort ms=5969.8
+2026-12-25 17:32:56 [warning  ] over_budget                    budget=400 function=ParquetTelemetryStore.cohort ms=5975.9
+2026-12-25 17:32:56 [warning  ] over_budget                    budget=400 function=ToolBox.query_upstream_chamber_cohort ms=5978.5
+2026-12-25 17:32:56 [warning  ] over_budget                    budget=400 function=ParquetTelemetryStore.cohort ms=5986.7
+2026-12-25 17:32:56 [warning  ] over_budget                    budget=400 function=ToolBox.query_upstream_chamber_cohort ms=5987.3
+2026-12-25 17:32:56 [warning  ] over_budget                    budget=400 function=ParquetTelemetryStore.cohort ms=6005.9
+2026-12-25 17:32:56 [warning  ] over_budget                    budget=400 function=ToolBox.query_upstream_chamber_cohort ms=6007.6
+2026-12-25 17:32:56 [warning  ] over_budget                    budget=400 function=ParquetTelemetryStore.cohort ms=6063.0
+2026-12-25 17:32:56 [warning  ] over_budget                    budget=400 function=ToolBox.query_upstream_chamber_cohort ms=6064.4
+2026-12-25 17:32:56 [warning  ] over_budget                    budget=400 function=ParquetTelemetryStore.cohort ms=6161.9
+2026-12-25 17:32:56 [warning  ] over_budget                    budget=400 function=ToolBox.query_upstream_chamber_cohort ms=6162.8
+2026-12-25 17:32:56 [warning  ] over_budget                    budget=400 function=ParquetTelemetryStore.cohort ms=6190.2
+2026-12-25 17:32:56 [warning  ] over_budget                    budget=400 function=ToolBox.query_upstream_chamber_cohort ms=6190.6
+2026-12-25 17:32:56 [warning  ] over_budget                    budget=400 function=ParquetTelemetryStore.cohort ms=6274.8
+2026-12-25 17:32:56 [warning  ] over_budget                    budget=400 function=ToolBox.query_upstream_chamber_cohort ms=6275.1
+2026-12-25 17:32:56 [warning  ] over_budget                    budget=400 function=ParquetTelemetryStore.cohort ms=6389.7
+2026-12-25 17:32:56 [warning  ] over_budget                    budget=400 function=ToolBox.query_upstream_chamber_cohort ms=6390.9
+2026-12-25 17:32:56 [warning  ] over_budget                    budget=400 function=ParquetTelemetryStore.cohort ms=6394.3
+2026-12-25 17:32:56 [warning  ] over_budget                    budget=400 function=ToolBox.query_upstream_chamber_cohort ms=6394.9
+2026-12-25 17:32:56 [warning  ] over_budget                    budget=400 function=ParquetTelemetryStore.cohort ms=6401.7
+2026-12-25 17:32:56 [warning  ] over_budget                    budget=400 function=ToolBox.query_upstream_chamber_cohort ms=6402.6
+2026-12-25 17:32:56 [warning  ] over_budget                    budget=400 function=ParquetTelemetryStore.cohort ms=6433.4
+2026-12-25 17:32:56 [warning  ] over_budget                    budget=400 function=ToolBox.query_upstream_chamber_cohort ms=6437.1
+2026-12-25 17:32:56 [warning  ] over_budget                    budget=400 function=ParquetTelemetryStore.cohort ms=6497.5
+2026-12-25 17:32:56 [warning  ] over_budget                    budget=400 function=ToolBox.query_upstream_chamber_cohort ms=6498.0
+2026-12-25 17:32:56 [warning  ] over_budget                    budget=400 function=ParquetTelemetryStore.cohort ms=6788.0
+2026-12-25 17:32:56 [warning  ] over_budget                    budget=400 function=ToolBox.query_upstream_chamber_cohort ms=6790.9
+2026-12-25 17:32:56 [warning  ] over_budget                    budget=400 function=ParquetTelemetryStore.cohort ms=6796.8
+2026-12-25 17:32:56 [warning  ] over_budget                    budget=400 function=ToolBox.query_upstream_chamber_cohort ms=6798.2
+2026-12-25 17:32:56 [warning  ] over_budget                    budget=400 function=ParquetTelemetryStore.cohort ms=6805.9
+2026-12-25 17:32:56 [warning  ] over_budget                    budget=400 function=ToolBox.query_upstream_chamber_cohort ms=6806.8
+2026-12-25 17:32:57 [warning  ] over_budget                    budget=400 function=ParquetTelemetryStore.cohort ms=7311.8
+2026-12-25 17:32:57 [warning  ] over_budget                    budget=400 function=ToolBox.query_upstream_chamber_cohort ms=7829.1
+2026-12-25 17:32:58 [warning  ] over_budget                    budget=400 function=ParquetTelemetryStore.cohort ms=1672.4
+2026-12-25 17:32:58 [warning  ] over_budget                    budget=400 function=ToolBox.query_upstream_chamber_cohort ms=1673.5
+2026-12-25 17:32:58 [warning  ] over_budget                    budget=400 function=ParquetTelemetryStore.cohort ms=1703.3
+2026-12-25 17:32:58 [warning  ] over_budget                    budget=400 function=ToolBox.query_upstream_chamber_cohort ms=1709.5
+2026-12-25 17:32:58 [warning  ] over_budget                    budget=400 function=ParquetTelemetryStore.cohort ms=8234.9
+2026-12-25 17:32:58 [warning  ] over_budget                    budget=400 function=ToolBox.query_upstream_chamber_cohort ms=8235.6
+2026-12-25 17:32:58 [warning  ] over_budget                    budget=400 function=ParquetTelemetryStore.cohort ms=1734.0
+2026-12-25 17:32:58 [warning  ] over_budget                    budget=400 function=ToolBox.query_upstream_chamber_cohort ms=1735.3
+2026-12-25 17:32:58 [warning  ] over_budget                    budget=400 function=ParquetTelemetryStore.cohort ms=8248.5
+2026-12-25 17:32:58 [warning  ] over_budget                    budget=400 function=ToolBox.query_upstream_chamber_cohort ms=8250.3
+2026-12-25 17:32:58 [warning  ] over_budget                    budget=400 function=ParquetTelemetryStore.cohort ms=8252.1
+2026-12-25 17:32:58 [warning  ] over_budget                    budget=400 function=ToolBox.query_upstream_chamber_cohort ms=8252.6
+2026-12-25 17:32:58 [warning  ] over_budget                    budget=400 function=ParquetTelemetryStore.cohort ms=1747.2
+2026-12-25 17:32:58 [warning  ] over_budget                    budget=400 function=ToolBox.query_upstream_chamber_cohort ms=1747.6
+2026-12-25 17:32:58 [warning  ] over_budget                    budget=400 function=ParquetTelemetryStore.cohort ms=8257.2
+2026-12-25 17:32:58 [warning  ] over_budget                    budget=400 function=ToolBox.query_upstream_chamber_cohort ms=8257.6
+2026-12-25 17:32:58 [warning  ] over_budget                    budget=400 function=ParquetTelemetryStore.cohort ms=8259.1
+2026-12-25 17:32:58 [warning  ] over_budget                    budget=400 function=ToolBox.query_upstream_chamber_cohort ms=8259.7
+2026-12-25 17:32:58 [warning  ] over_budget                    budget=400 function=ParquetTelemetryStore.cohort ms=8261.8
+2026-12-25 17:32:58 [warning  ] over_budget                    budget=400 function=ToolBox.query_upstream_chamber_cohort ms=8262.2
+2026-12-25 17:32:58 [warning  ] over_budget                    budget=400 function=ParquetTelemetryStore.cohort ms=8264.4
+2026-12-25 17:32:58 [warning  ] over_budget                    budget=400 function=ToolBox.query_upstream_chamber_cohort ms=8264.9
+2026-12-25 17:32:58 [warning  ] over_budget                    budget=400 function=ParquetTelemetryStore.cohort ms=1576.3
+2026-12-25 17:32:58 [warning  ] over_budget                    budget=400 function=ToolBox.query_upstream_chamber_cohort ms=1576.6
+2026-12-25 17:32:58 [warning  ] over_budget                    budget=400 function=ParquetTelemetryStore.cohort ms=1590.5
+2026-12-25 17:32:58 [warning  ] over_budget                    budget=400 function=ToolBox.query_upstream_chamber_cohort ms=1590.9
+2026-12-25 17:32:58 [warning  ] over_budget                    budget=400 function=ParquetTelemetryStore.cohort ms=1595.8
+2026-12-25 17:32:58 [warning  ] over_budget                    budget=400 function=ToolBox.query_upstream_chamber_cohort ms=1596.2
+2026-12-25 17:32:58 [warning  ] over_budget                    budget=400 function=ParquetTelemetryStore.cohort ms=1610.1
+2026-12-25 17:32:58 [warning  ] over_budget                    budget=400 function=ToolBox.query_upstream_chamber_cohort ms=1610.4
+2026-12-25 17:33:01 [warning  ] over_budget                    budget=150 function=HybridRetriever.search ms=3513.9
+2026-12-25 17:33:01 [warning  ] over_budget                    budget=150 function=HybridRetriever.search ms=3508.0
+2026-12-25 17:33:01 [warning  ] over_budget                    budget=150 function=HybridRetriever.search ms=3388.0
+2026-12-25 17:33:01 [warning  ] over_budget                    budget=150 function=HybridRetriever.search ms=3361.0
+2026-12-25 17:33:01 [warning  ] over_budget                    budget=150 function=HybridRetriever.search ms=3397.4
+2026-12-25 17:33:01 [warning  ] over_budget                    budget=150 function=HybridRetriever.search ms=3512.5
+2026-12-25 17:33:01 [warning  ] over_budget                    budget=150 function=HybridRetriever.search ms=3531.5
+2026-12-25 17:33:01 [warning  ] over_budget                    budget=150 function=HybridRetriever.search ms=3544.3
+2026-12-25 17:33:01 [warning  ] over_budget                    budget=150 function=HybridRetriever.search ms=3556.2
+2026-12-25 17:33:01 [warning  ] over_budget                    budget=150 function=HybridRetriever.search ms=3500.7
+2026-12-25 17:33:01 [warning  ] over_budget                    budget=150 function=HybridRetriever.search ms=4885.3
+2026-12-25 17:33:01 [warning  ] over_budget                    budget=150 function=HybridRetriever.search ms=3393.5
+2026-12-25 17:33:02 [warning  ] over_budget                    budget=150 function=HybridRetriever.search ms=206.4
+2026-12-25 17:33:02 [warning  ] over_budget                    budget=150 function=HybridRetriever.search ms=338.4
+2026-12-25 17:33:02 [warning  ] over_budget                    budget=150 function=HybridRetriever.search ms=348.6
+2026-12-25 17:33:02 [warning  ] over_budget                    budget=150 function=HybridRetriever.search ms=180.7
+2026-12-25 17:33:02 [warning  ] over_budget                    budget=150 function=HybridRetriever.search ms=211.0
+2026-12-25 17:33:02 [warning  ] over_budget                    budget=400 function=ParquetTelemetryStore.cohort ms=5413.1
+2026-12-25 17:33:02 [warning  ] over_budget                    budget=400 function=ToolBox.query_upstream_chamber_cohort ms=5413.8
+2026-12-25 17:33:02 [warning  ] over_budget                    budget=400 function=ParquetTelemetryStore.cohort ms=5592.4
+2026-12-25 17:33:02 [warning  ] over_budget                    budget=400 function=ToolBox.query_upstream_chamber_cohort ms=5592.7
+2026-12-25 17:33:02 [warning  ] over_budget                    budget=400 function=ParquetTelemetryStore.cohort ms=5681.0
+2026-12-25 17:33:02 [warning  ] over_budget                    budget=400 function=ToolBox.query_upstream_chamber_cohort ms=5681.9
+2026-12-25 17:33:02 [warning  ] over_budget                    budget=400 function=ParquetTelemetryStore.cohort ms=462.4
+2026-12-25 17:33:02 [warning  ] over_budget                    budget=400 function=ToolBox.query_upstream_chamber_cohort ms=464.2
+2026-12-25 17:33:02 [warning  ] over_budget                    budget=400 function=ParquetTelemetryStore.cohort ms=468.0
+2026-12-25 17:33:02 [warning  ] over_budget                    budget=400 function=ToolBox.query_upstream_chamber_cohort ms=469.5
+2026-12-25 17:33:02 [warning  ] over_budget                    budget=400 function=ParquetTelemetryStore.cohort ms=471.0
+2026-12-25 17:33:02 [warning  ] over_budget                    budget=400 function=ToolBox.query_upstream_chamber_cohort ms=471.3
+2026-12-25 17:33:02 [warning  ] over_budget                    budget=400 function=ParquetTelemetryStore.cohort ms=472.2
+2026-12-25 17:33:02 [warning  ] over_budget                    budget=400 function=ToolBox.query_upstream_chamber_cohort ms=472.4
+{
+  "vision_single_ms_p50": 31.48939999664435,
+  "vision_single_ms_p95": 49.106624992418794,
+  "batch_ms_p50": 2739.390499991714,
+  "batch_ms_p95": 3291.4292799890973,
+  "batch_size": 256,
+  "cohort_ms_p50": 35.84645000228193,
+  "cohort_ms_p95": 44.71488500785199,
+  "rag_ms_p50": 26.830900002096314,
+  "rag_ms_p95": 36.32020999211817,
+  "load_20_investigations_p95_s": 24.952211845005515,
+  "polar_wafers": 172950,
+  "polar_single_s": 250.59503050000058,
+  "polar_pool_s": 143.2966099000041,
+  "polar_speedup": 1.748785478420403,
+  "stream_wafers": 20000,
+  "stream_seconds": 192.16959780000616,
+  "stream_peak_rss_mb": 424.198144
+}
+perf exit 0
+== experiments attempt 1
+base_batch64 0.5687 0.9868989072951045
+no_augment 0.5593 0.9903030367922065
+lambda_r=0 0.5676 0.9732804126037873
+lambda_r=0.25 0.554 0.9899865996015296
+lambda_r=4 0.6105 0.986920651027103

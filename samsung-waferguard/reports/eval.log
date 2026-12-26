@@ -1,0 +1,367 @@
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights:  50%|████▉     | 51/103 [00:00<00:00, 500.74it/s]Loading weights: 100%|██████████| 103/103 [00:00<00:00, 736.11it/s]
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+E:\INTERNMO\Samsung WaferGuard\samsung-waferguard\waferguard\agent\graph.py:215: UserWarning: Discarding nonzero nanoseconds in conversion.
+  row["mid_ts"].to_pydatetime(),
+2026-12-25 15:51:54 [warning  ] over_budget                    budget=400 function=ParquetTelemetryStore.cohort ms=746.0
+2026-12-25 15:51:54 [warning  ] over_budget                    budget=400 function=ToolBox.query_upstream_chamber_cohort ms=752.3
+2026-12-25 15:51:54 [warning  ] over_budget                    budget=400 function=ParquetTelemetryStore.cohort ms=784.0
+2026-12-25 15:51:54 [warning  ] over_budget                    budget=400 function=ToolBox.query_upstream_chamber_cohort ms=784.4
+2026-12-25 15:51:54 [warning  ] over_budget                    budget=400 function=ParquetTelemetryStore.cohort ms=797.7
+2026-12-25 15:51:54 [warning  ] over_budget                    budget=400 function=ToolBox.query_upstream_chamber_cohort ms=798.0
+2026-12-25 15:51:54 [warning  ] over_budget                    budget=400 function=ParquetTelemetryStore.cohort ms=799.5
+2026-12-25 15:51:54 [warning  ] over_budget                    budget=400 function=ToolBox.query_upstream_chamber_cohort ms=799.7
+2026-12-25 15:51:54 [warning  ] over_budget                    budget=400 function=ParquetTelemetryStore.cohort ms=792.7
+2026-12-25 15:51:54 [warning  ] over_budget                    budget=400 function=ToolBox.query_upstream_chamber_cohort ms=793.0
+2026-12-25 15:51:54 [warning  ] over_budget                    budget=400 function=ParquetTelemetryStore.cohort ms=785.9
+2026-12-25 15:51:54 [warning  ] over_budget                    budget=400 function=ToolBox.query_upstream_chamber_cohort ms=786.2
+E:\INTERNMO\Samsung WaferGuard\samsung-waferguard\waferguard\agent\graph.py:215: UserWarning: Discarding nonzero nanoseconds in conversion.
+  row["mid_ts"].to_pydatetime(),
+E:\INTERNMO\Samsung WaferGuard\samsung-waferguard\waferguard\agent\graph.py:215: UserWarning: Discarding nonzero nanoseconds in conversion.
+  row["mid_ts"].to_pydatetime(),
+2026-12-25 15:51:56 [warning  ] over_budget                    budget=400 function=ParquetTelemetryStore.cohort ms=435.1
+2026-12-25 15:51:56 [warning  ] over_budget                    budget=400 function=ToolBox.query_upstream_chamber_cohort ms=435.8
+2026-12-25 15:51:56 [warning  ] over_budget                    budget=400 function=ParquetTelemetryStore.cohort ms=466.7
+2026-12-25 15:51:56 [warning  ] over_budget                    budget=400 function=ToolBox.query_upstream_chamber_cohort ms=467.0
+2026-12-25 15:51:56 [warning  ] over_budget                    budget=400 function=ParquetTelemetryStore.cohort ms=472.3
+2026-12-25 15:51:56 [warning  ] over_budget                    budget=400 function=ToolBox.query_upstream_chamber_cohort ms=472.7
+E:\INTERNMO\Samsung WaferGuard\samsung-waferguard\waferguard\agent\graph.py:215: UserWarning: Discarding nonzero nanoseconds in conversion.
+  row["mid_ts"].to_pydatetime(),
+E:\INTERNMO\Samsung WaferGuard\samsung-waferguard\waferguard\agent\graph.py:215: UserWarning: Discarding nonzero nanoseconds in conversion.
+  row["mid_ts"].to_pydatetime(),
+E:\INTERNMO\Samsung WaferGuard\samsung-waferguard\waferguard\agent\graph.py:215: UserWarning: Discarding nonzero nanoseconds in conversion.
+  row["mid_ts"].to_pydatetime(),
+E:\INTERNMO\Samsung WaferGuard\samsung-waferguard\waferguard\agent\graph.py:215: UserWarning: Discarding nonzero nanoseconds in conversion.
+  row["mid_ts"].to_pydatetime(),
+E:\INTERNMO\Samsung WaferGuard\samsung-waferguard\waferguard\agent\graph.py:215: UserWarning: Discarding nonzero nanoseconds in conversion.
+  row["mid_ts"].to_pydatetime(),
+E:\INTERNMO\Samsung WaferGuard\samsung-waferguard\waferguard\agent\graph.py:215: UserWarning: Discarding nonzero nanoseconds in conversion.
+  row["mid_ts"].to_pydatetime(),
+E:\INTERNMO\Samsung WaferGuard\samsung-waferguard\waferguard\agent\graph.py:215: UserWarning: Discarding nonzero nanoseconds in conversion.
+  row["mid_ts"].to_pydatetime(),
+E:\INTERNMO\Samsung WaferGuard\samsung-waferguard\waferguard\agent\graph.py:215: UserWarning: Discarding nonzero nanoseconds in conversion.
+  row["mid_ts"].to_pydatetime(),
+E:\INTERNMO\Samsung WaferGuard\samsung-waferguard\waferguard\agent\graph.py:215: UserWarning: Discarding nonzero nanoseconds in conversion.
+  row["mid_ts"].to_pydatetime(),
+E:\INTERNMO\Samsung WaferGuard\samsung-waferguard\waferguard\agent\graph.py:215: UserWarning: Discarding nonzero nanoseconds in conversion.
+  row["mid_ts"].to_pydatetime(),
+2026-12-25 15:52:03 [warning  ] over_budget                    budget=400 function=ParquetTelemetryStore.cohort ms=406.1
+2026-12-25 15:52:03 [warning  ] over_budget                    budget=400 function=ToolBox.query_upstream_chamber_cohort ms=408.1
+2026-12-25 15:52:03 [warning  ] over_budget                    budget=400 function=ParquetTelemetryStore.cohort ms=410.1
+2026-12-25 15:52:03 [warning  ] over_budget                    budget=400 function=ToolBox.query_upstream_chamber_cohort ms=410.5
+2026-12-25 15:52:03 [warning  ] over_budget                    budget=400 function=ParquetTelemetryStore.cohort ms=452.9
+2026-12-25 15:52:03 [warning  ] over_budget                    budget=400 function=ToolBox.query_upstream_chamber_cohort ms=453.3
+2026-12-25 15:52:03 [warning  ] over_budget                    budget=400 function=ParquetTelemetryStore.cohort ms=471.4
+2026-12-25 15:52:03 [warning  ] over_budget                    budget=400 function=ToolBox.query_upstream_chamber_cohort ms=473.0
+2026-12-25 15:52:03 [warning  ] over_budget                    budget=400 function=ParquetTelemetryStore.cohort ms=490.1
+2026-12-25 15:52:03 [warning  ] over_budget                    budget=400 function=ToolBox.query_upstream_chamber_cohort ms=490.5
+2026-12-25 15:52:03 [warning  ] over_budget                    budget=400 function=ParquetTelemetryStore.cohort ms=483.8
+2026-12-25 15:52:03 [warning  ] over_budget                    budget=400 function=ToolBox.query_upstream_chamber_cohort ms=484.1
+E:\INTERNMO\Samsung WaferGuard\samsung-waferguard\waferguard\agent\graph.py:215: UserWarning: Discarding nonzero nanoseconds in conversion.
+  row["mid_ts"].to_pydatetime(),
+E:\INTERNMO\Samsung WaferGuard\samsung-waferguard\waferguard\agent\graph.py:215: UserWarning: Discarding nonzero nanoseconds in conversion.
+  row["mid_ts"].to_pydatetime(),
+E:\INTERNMO\Samsung WaferGuard\samsung-waferguard\waferguard\agent\graph.py:215: UserWarning: Discarding nonzero nanoseconds in conversion.
+  row["mid_ts"].to_pydatetime(),
+E:\INTERNMO\Samsung WaferGuard\samsung-waferguard\waferguard\agent\graph.py:215: UserWarning: Discarding nonzero nanoseconds in conversion.
+  row["mid_ts"].to_pydatetime(),
+E:\INTERNMO\Samsung WaferGuard\samsung-waferguard\waferguard\agent\graph.py:215: UserWarning: Discarding nonzero nanoseconds in conversion.
+  row["mid_ts"].to_pydatetime(),
+E:\INTERNMO\Samsung WaferGuard\samsung-waferguard\waferguard\agent\graph.py:215: UserWarning: Discarding nonzero nanoseconds in conversion.
+  row["mid_ts"].to_pydatetime(),
+E:\INTERNMO\Samsung WaferGuard\samsung-waferguard\waferguard\agent\graph.py:215: UserWarning: Discarding nonzero nanoseconds in conversion.
+  row["mid_ts"].to_pydatetime(),
+2026-12-25 15:52:08 [warning  ] over_budget                    budget=400 function=ParquetTelemetryStore.cohort ms=406.2
+2026-12-25 15:52:08 [warning  ] over_budget                    budget=400 function=ToolBox.query_upstream_chamber_cohort ms=406.7
+2026-12-25 15:52:08 [warning  ] over_budget                    budget=400 function=ParquetTelemetryStore.cohort ms=412.0
+2026-12-25 15:52:08 [warning  ] over_budget                    budget=400 function=ToolBox.query_upstream_chamber_cohort ms=412.3
+E:\INTERNMO\Samsung WaferGuard\samsung-waferguard\waferguard\agent\graph.py:215: UserWarning: Discarding nonzero nanoseconds in conversion.
+  row["mid_ts"].to_pydatetime(),
+E:\INTERNMO\Samsung WaferGuard\samsung-waferguard\waferguard\agent\graph.py:215: UserWarning: Discarding nonzero nanoseconds in conversion.
+  row["mid_ts"].to_pydatetime(),
+E:\INTERNMO\Samsung WaferGuard\samsung-waferguard\waferguard\agent\graph.py:215: UserWarning: Discarding nonzero nanoseconds in conversion.
+  row["mid_ts"].to_pydatetime(),
+E:\INTERNMO\Samsung WaferGuard\samsung-waferguard\waferguard\agent\graph.py:215: UserWarning: Discarding nonzero nanoseconds in conversion.
+  row["mid_ts"].to_pydatetime(),
+E:\INTERNMO\Samsung WaferGuard\samsung-waferguard\waferguard\agent\graph.py:215: UserWarning: Discarding nonzero nanoseconds in conversion.
+  row["mid_ts"].to_pydatetime(),
+E:\INTERNMO\Samsung WaferGuard\samsung-waferguard\waferguard\agent\graph.py:215: UserWarning: Discarding nonzero nanoseconds in conversion.
+  row["mid_ts"].to_pydatetime(),
+E:\INTERNMO\Samsung WaferGuard\samsung-waferguard\waferguard\agent\graph.py:215: UserWarning: Discarding nonzero nanoseconds in conversion.
+  row["mid_ts"].to_pydatetime(),
+E:\INTERNMO\Samsung WaferGuard\samsung-waferguard\waferguard\agent\graph.py:215: UserWarning: Discarding nonzero nanoseconds in conversion.
+  row["mid_ts"].to_pydatetime(),
+E:\INTERNMO\Samsung WaferGuard\samsung-waferguard\waferguard\agent\graph.py:215: UserWarning: Discarding nonzero nanoseconds in conversion.
+  row["mid_ts"].to_pydatetime(),
+E:\INTERNMO\Samsung WaferGuard\samsung-waferguard\waferguard\agent\graph.py:215: UserWarning: Discarding nonzero nanoseconds in conversion.
+  row["mid_ts"].to_pydatetime(),
+E:\INTERNMO\Samsung WaferGuard\samsung-waferguard\waferguard\agent\graph.py:215: UserWarning: Discarding nonzero nanoseconds in conversion.
+  row["mid_ts"].to_pydatetime(),
+E:\INTERNMO\Samsung WaferGuard\samsung-waferguard\waferguard\agent\graph.py:215: UserWarning: Discarding nonzero nanoseconds in conversion.
+  row["mid_ts"].to_pydatetime(),
+E:\INTERNMO\Samsung WaferGuard\samsung-waferguard\waferguard\agent\graph.py:215: UserWarning: Discarding nonzero nanoseconds in conversion.
+  row["mid_ts"].to_pydatetime(),
+E:\INTERNMO\Samsung WaferGuard\samsung-waferguard\waferguard\agent\graph.py:215: UserWarning: Discarding nonzero nanoseconds in conversion.
+  row["mid_ts"].to_pydatetime(),
+E:\INTERNMO\Samsung WaferGuard\samsung-waferguard\waferguard\agent\graph.py:215: UserWarning: Discarding nonzero nanoseconds in conversion.
+  row["mid_ts"].to_pydatetime(),
+E:\INTERNMO\Samsung WaferGuard\samsung-waferguard\waferguard\agent\graph.py:215: UserWarning: Discarding nonzero nanoseconds in conversion.
+  row["mid_ts"].to_pydatetime(),
+E:\INTERNMO\Samsung WaferGuard\samsung-waferguard\waferguard\agent\graph.py:215: UserWarning: Discarding nonzero nanoseconds in conversion.
+  row["mid_ts"].to_pydatetime(),
+E:\INTERNMO\Samsung WaferGuard\samsung-waferguard\waferguard\agent\graph.py:215: UserWarning: Discarding nonzero nanoseconds in conversion.
+  row["mid_ts"].to_pydatetime(),
+E:\INTERNMO\Samsung WaferGuard\samsung-waferguard\waferguard\agent\graph.py:215: UserWarning: Discarding nonzero nanoseconds in conversion.
+  row["mid_ts"].to_pydatetime(),
+E:\INTERNMO\Samsung WaferGuard\samsung-waferguard\waferguard\agent\graph.py:215: UserWarning: Discarding nonzero nanoseconds in conversion.
+  row["mid_ts"].to_pydatetime(),
+E:\INTERNMO\Samsung WaferGuard\samsung-waferguard\waferguard\agent\graph.py:215: UserWarning: Discarding nonzero nanoseconds in conversion.
+  row["mid_ts"].to_pydatetime(),
+E:\INTERNMO\Samsung WaferGuard\samsung-waferguard\waferguard\agent\graph.py:215: UserWarning: Discarding nonzero nanoseconds in conversion.
+  row["mid_ts"].to_pydatetime(),
+E:\INTERNMO\Samsung WaferGuard\samsung-waferguard\waferguard\agent\graph.py:215: UserWarning: Discarding nonzero nanoseconds in conversion.
+  row["mid_ts"].to_pydatetime(),
+E:\INTERNMO\Samsung WaferGuard\samsung-waferguard\waferguard\agent\graph.py:215: UserWarning: Discarding nonzero nanoseconds in conversion.
+  row["mid_ts"].to_pydatetime(),
+E:\INTERNMO\Samsung WaferGuard\samsung-waferguard\waferguard\agent\graph.py:215: UserWarning: Discarding nonzero nanoseconds in conversion.
+  row["mid_ts"].to_pydatetime(),
+E:\INTERNMO\Samsung WaferGuard\samsung-waferguard\waferguard\agent\graph.py:215: UserWarning: Discarding nonzero nanoseconds in conversion.
+  row["mid_ts"].to_pydatetime(),
+E:\INTERNMO\Samsung WaferGuard\samsung-waferguard\waferguard\agent\graph.py:215: UserWarning: Discarding nonzero nanoseconds in conversion.
+  row["mid_ts"].to_pydatetime(),
+E:\INTERNMO\Samsung WaferGuard\samsung-waferguard\waferguard\agent\graph.py:215: UserWarning: Discarding nonzero nanoseconds in conversion.
+  row["mid_ts"].to_pydatetime(),
+E:\INTERNMO\Samsung WaferGuard\samsung-waferguard\waferguard\agent\graph.py:215: UserWarning: Discarding nonzero nanoseconds in conversion.
+  row["mid_ts"].to_pydatetime(),
+E:\INTERNMO\Samsung WaferGuard\samsung-waferguard\waferguard\agent\graph.py:215: UserWarning: Discarding nonzero nanoseconds in conversion.
+  row["mid_ts"].to_pydatetime(),
+E:\INTERNMO\Samsung WaferGuard\samsung-waferguard\waferguard\agent\graph.py:215: UserWarning: Discarding nonzero nanoseconds in conversion.
+  row["mid_ts"].to_pydatetime(),
+2026-12-25 15:52:24 [warning  ] over_budget                    budget=400 function=ParquetTelemetryStore.cohort ms=448.9
+2026-12-25 15:52:24 [warning  ] over_budget                    budget=400 function=ToolBox.query_upstream_chamber_cohort ms=449.4
+2026-12-25 15:52:24 [warning  ] over_budget                    budget=400 function=ParquetTelemetryStore.cohort ms=453.6
+2026-12-25 15:52:24 [warning  ] over_budget                    budget=400 function=ToolBox.query_upstream_chamber_cohort ms=453.9
+E:\INTERNMO\Samsung WaferGuard\samsung-waferguard\waferguard\agent\graph.py:215: UserWarning: Discarding nonzero nanoseconds in conversion.
+  row["mid_ts"].to_pydatetime(),
+E:\INTERNMO\Samsung WaferGuard\samsung-waferguard\waferguard\agent\graph.py:215: UserWarning: Discarding nonzero nanoseconds in conversion.
+  row["mid_ts"].to_pydatetime(),
+E:\INTERNMO\Samsung WaferGuard\samsung-waferguard\waferguard\agent\graph.py:215: UserWarning: Discarding nonzero nanoseconds in conversion.
+  row["mid_ts"].to_pydatetime(),
+2026-12-25 15:52:26 [warning  ] over_budget                    budget=400 function=ParquetTelemetryStore.cohort ms=405.8
+2026-12-25 15:52:26 [warning  ] over_budget                    budget=400 function=ToolBox.query_upstream_chamber_cohort ms=406.2
+2026-12-25 15:52:26 [warning  ] over_budget                    budget=400 function=ParquetTelemetryStore.cohort ms=410.4
+2026-12-25 15:52:26 [warning  ] over_budget                    budget=400 function=ToolBox.query_upstream_chamber_cohort ms=410.8
+2026-12-25 15:52:26 [warning  ] over_budget                    budget=400 function=ParquetTelemetryStore.cohort ms=437.0
+2026-12-25 15:52:26 [warning  ] over_budget                    budget=400 function=ToolBox.query_upstream_chamber_cohort ms=437.3
+2026-12-25 15:52:26 [warning  ] over_budget                    budget=400 function=ParquetTelemetryStore.cohort ms=495.7
+2026-12-25 15:52:26 [warning  ] over_budget                    budget=400 function=ToolBox.query_upstream_chamber_cohort ms=496.6
+2026-12-25 15:52:26 [warning  ] over_budget                    budget=400 function=ParquetTelemetryStore.cohort ms=505.6
+2026-12-25 15:52:26 [warning  ] over_budget                    budget=400 function=ToolBox.query_upstream_chamber_cohort ms=506.1
+2026-12-25 15:52:26 [warning  ] over_budget                    budget=400 function=ParquetTelemetryStore.cohort ms=535.7
+2026-12-25 15:52:26 [warning  ] over_budget                    budget=400 function=ToolBox.query_upstream_chamber_cohort ms=536.1
+2026-12-25 15:52:26 [warning  ] over_budget                    budget=400 function=ParquetTelemetryStore.cohort ms=537.8
+2026-12-25 15:52:26 [warning  ] over_budget                    budget=400 function=ToolBox.query_upstream_chamber_cohort ms=538.1
+{
+  "vision": {
+    "model_version": "v2",
+    "n_test": 25644,
+    "n_zero_day": 1015,
+    "classification": {
+      "macro_f1": 0.826011902797453,
+      "cwr": 0.824303242358253,
+      "recall": {
+        "Center": 0.838160136286201,
+        "Donut": 0.9863013698630136,
+        "Edge-Loc": 0.6598202824133504,
+        "Edge-Ring": 0.9405320813771518,
+        "Loc": 0.6981481481481482,
+        "Scratch": 0.6994535519125683,
+        "none": 0.9915780940371104
+      },
+      "precision": {
+        "Center": 0.9407265774378585,
+        "Donut": 0.6990291262135923,
+        "Edge-Loc": 0.8467874794069192,
+        "Edge-Ring": 0.970137207425343,
+        "Loc": 0.699443413729128,
+        "Scratch": 0.6918918918918919,
+        "none": 0.9808000712758375
+      },
+      "f1": {
+        "Center": 0.8864864864864865,
+        "Donut": 0.8181818181818181,
+        "Edge-Loc": 0.7417027417027416,
+        "Edge-Ring": 0.9551052840683355,
+        "Loc": 0.6987951807228916,
+        "Scratch": 0.6956521739130436,
+        "none": 0.9861596345068531
+      },
+      "support": {
+        "Center": 587,
+        "Donut": 73,
+        "Edge-Loc": 779,
+        "Edge-Ring": 1278,
+        "Loc": 540,
+        "Scratch": 183,
+        "none": 22204
+      },
+      "false_alarm_rate": 0.008421905962889609,
+      "confusion": [
+        [
+          492,
+          5,
+          0,
+          0,
+          8,
+          0,
+          82
+        ],
+        [
+          0,
+          72,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          4,
+          514,
+          5,
+          67,
+          4,
+          184
+        ],
+        [
+          0,
+          0,
+          45,
+          1202,
+          0,
+          0,
+          31
+        ],
+        [
+          18,
+          15,
+          8,
+          0,
+          377,
+          30,
+          92
+        ],
+        [
+          0,
+          3,
+          0,
+          1,
+          9,
+          128,
+          42
+        ],
+        [
+          12,
+          4,
+          40,
+          31,
+          77,
+          23,
+          22017
+        ]
+      ],
+      "false_alarm_rate_defect_or_novel": 0.017924698252567105
+    },
+    "severity_mae_pts": 0.7128980755805969,
+    "novelty": {
+      "auroc_combined": 0.9939301523781863,
+      "auroc_mse": 0.9872671893213096,
+      "auroc_mahalanobis": 0.9908966884964496,
+      "bh_detection_rate_zero_day": 0.6798029556650246,
+      "bh_false_flag_rate_known": 0.011230697239120261,
+      "bh_empirical_fdr": 0.294478527607362,
+      "mse_thresholds": {
+        "2-sigma": {
+          "threshold": 0.04737743741675028,
+          "false_alarm_known": 0.04445484323818437,
+          "detection_zero_day": 0.9596059113300492
+        },
+        "3-sigma": {
+          "threshold": 0.06200367282164465,
+          "false_alarm_known": 0.023319294961784434,
+          "detection_zero_day": 0.9330049261083744
+        },
+        "4-sigma": {
+          "threshold": 0.07662990822653903,
+          "false_alarm_known": 0.011113710809546092,
+          "detection_zero_day": 0.8876847290640394
+        },
+        "p98": {
+          "threshold": 0.0651525458693504,
+          "false_alarm_known": 0.020316643269380753,
+          "detection_zero_day": 0.929064039408867
+        },
+        "p99": {
+          "threshold": 0.07828511014580725,
+          "false_alarm_known": 0.010177819372952738,
+          "detection_zero_day": 0.8837438423645321
+        },
+        "p99.5": {
+          "threshold": 0.09128493472933749,
+          "false_alarm_known": 0.004757448136016222,
+          "detection_zero_day": 0.8167487684729065
+        }
+      }
+    },
+    "gradcam": {
+      "checked": 100.0,
+      "peak_on_failing_die": 0.68,
+      "peak_within_4px": 0.99
+    }
+  },
+  "agent": {
+    "cases": 54,
+    "top1_accuracy": 0.6296,
+    "top3_accuracy": 1.0,
+    "signature_accuracy": 0.8519,
+    "dossiers_drafted": 0.9444,
+    "falsification_rate": 1.0,
+    "downstream_blame_rate": 0.0,
+    "citation_validity": 1.0,
+    "unauthorised_actions": 0,
+    "p95_seconds": 0.96,
+    "route_length": 14,
+    "by_signature": {
+      "Center": {
+        "n": 10,
+        "top1": 0.2,
+        "top3": 1.0
+      },
+      "Donut": {
+        "n": 9,
+        "top1": 0.7777777777777778,
+        "top3": 1.0
+      },
+      "Edge-Loc": {
+        "n": 10,
+        "top1": 0.7,
+        "top3": 1.0
+      },
+      "Edge-Ring": {
+        "n": 10,
+        "top1": 0.8,
+        "top3": 1.0
+      },
+      "Loc": {
+        "n": 10,
+        "top1": 0.6,
+        "top3": 1.0
+      },
+      "Scratch": {
+        "n": 5,
+        "top1": 0.8,
+        "top3": 1.0
+      }
+    }
+  }
+}

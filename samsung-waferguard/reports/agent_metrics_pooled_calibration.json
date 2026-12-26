@@ -1,0 +1,45 @@
+{
+  "cases": 54,
+  "top1_accuracy": 0.537,
+  "top3_accuracy": 0.8889,
+  "signature_accuracy": 0.5,
+  "dossiers_drafted": 0.9444,
+  "falsification_rate": 1.0,
+  "downstream_blame_rate": 0.0,
+  "citation_validity": 1.0,
+  "unauthorised_actions": 0,
+  "p95_seconds": 1.66,
+  "route_length": 14,
+  "by_signature": {
+    "Center": {
+      "n": 10,
+      "top1": 0.6,
+      "top3": 1.0
+    },
+    "Donut": {
+      "n": 9,
+      "top1": 0.1111111111111111,
+      "top3": 0.3333333333333333
+    },
+    "Edge-Loc": {
+      "n": 10,
+      "top1": 0.5,
+      "top3": 1.0
+    },
+    "Edge-Ring": {
+      "n": 10,
+      "top1": 0.8,
+      "top3": 1.0
+    },
+    "Loc": {
+      "n": 10,
+      "top1": 0.5,
+      "top3": 1.0
+    },
+    "Scratch": {
+      "n": 5,
+      "top1": 0.8,
+      "top3": 1.0
+    }
+  }
+}

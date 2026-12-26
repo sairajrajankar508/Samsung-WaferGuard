@@ -1,0 +1,181 @@
+== experiments attempt 1
+Traceback (most recent call last):
+  File "<frozen runpy>", line 203, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "E:\INTERNMO\Samsung WaferGuard\samsung-waferguard\waferguard\cli.py", line 132, in <module>
+    main()
+    ~~~~^^
+  File "E:\INTERNMO\Samsung WaferGuard\samsung-waferguard\waferguard\cli.py", line 126, in main
+    result = COMMANDS[args.command](Settings(), args)
+  File "E:\INTERNMO\Samsung WaferGuard\samsung-waferguard\waferguard\cli.py", line 56, in cmd_experiments
+    return run_experiments(settings)
+  File "E:\INTERNMO\Samsung WaferGuard\samsung-waferguard\waferguard\evaluation\experiments.py", line 76, in run_experiments
+    model, _, train_split, val_split = train(settings, config, verbose=False)
+                                       ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\INTERNMO\Samsung WaferGuard\samsung-waferguard\waferguard\models\trainer.py", line 188, in train
+    out = model(x, torch.from_numpy(train_split.sensors[items]))
+  File "E:\INTERNMO\Samsung WaferGuard\samsung-waferguard\.venv\Lib\site-packages\torch\nn\modules\module.py", line 1788, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "E:\INTERNMO\Samsung WaferGuard\samsung-waferguard\.venv\Lib\site-packages\torch\nn\modules\module.py", line 1799, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "E:\INTERNMO\Samsung WaferGuard\samsung-waferguard\waferguard\models\network.py", line 67, in forward
+    recon=torch.sigmoid(self.decoder(features)),
+                        ~~~~~~~~~~~~^^^^^^^^^^
+  File "E:\INTERNMO\Samsung WaferGuard\samsung-waferguard\.venv\Lib\site-packages\torch\nn\modules\module.py", line 1788, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "E:\INTERNMO\Samsung WaferGuard\samsung-waferguard\.venv\Lib\site-packages\torch\nn\modules\module.py", line 1799, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "E:\INTERNMO\Samsung WaferGuard\samsung-waferguard\.venv\Lib\site-packages\torch\nn\modules\container.py", line 259, in forward
+    input = module(input)
+  File "E:\INTERNMO\Samsung WaferGuard\samsung-waferguard\.venv\Lib\site-packages\torch\nn\modules\module.py", line 1788, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "E:\INTERNMO\Samsung WaferGuard\samsung-waferguard\.venv\Lib\site-packages\torch\nn\modules\module.py", line 1799, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "E:\INTERNMO\Samsung WaferGuard\samsung-waferguard\.venv\Lib\site-packages\torch\nn\modules\activation.py", line 143, in forward
+    return F.relu(input, inplace=self.inplace)
+           ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\INTERNMO\Samsung WaferGuard\samsung-waferguard\.venv\Lib\site-packages\torch\nn\functional.py", line 1824, in relu
+    result = torch.relu(input)
+RuntimeError: [enforce fail at alloc_cpu.cpp:117] data. DefaultCPUAllocator: not enough memory: you tried to allocate 33554432 bytes.
+attempt 1 failed
+== experiments attempt 2
+Traceback (most recent call last):
+  File "<frozen runpy>", line 203, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "E:\INTERNMO\Samsung WaferGuard\samsung-waferguard\waferguard\cli.py", line 132, in <module>
+    main()
+    ~~~~^^
+  File "E:\INTERNMO\Samsung WaferGuard\samsung-waferguard\waferguard\cli.py", line 126, in main
+    result = COMMANDS[args.command](Settings(), args)
+  File "E:\INTERNMO\Samsung WaferGuard\samsung-waferguard\waferguard\cli.py", line 56, in cmd_experiments
+    return run_experiments(settings)
+  File "E:\INTERNMO\Samsung WaferGuard\samsung-waferguard\waferguard\evaluation\experiments.py", line 76, in run_experiments
+    model, _, train_split, val_split = train(settings, config, verbose=False)
+                                       ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\INTERNMO\Samsung WaferGuard\samsung-waferguard\waferguard\models\trainer.py", line 196, in train
+    loss.backward()
+    ~~~~~~~~~~~~~^^
+  File "E:\INTERNMO\Samsung WaferGuard\samsung-waferguard\.venv\Lib\site-packages\torch\_tensor.py", line 647, in backward
+    torch.autograd.backward(
+    ~~~~~~~~~~~~~~~~~~~~~~~^
+        self,
+        ^^^^^
+    ...<4 lines>...
+        disallow_implicit_grad_accumulation=disallow_implicit_grad_accumulation,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "E:\INTERNMO\Samsung WaferGuard\samsung-waferguard\.venv\Lib\site-packages\torch\autograd\__init__.py", line 406, in backward
+    _engine_run_backward(
+    ~~~~~~~~~~~~~~~~~~~~^
+        tensors,
+        ^^^^^^^^
+    ...<6 lines>...
+        disallow_implicit_grad_accumulation=disallow_implicit_grad_accumulation,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "E:\INTERNMO\Samsung WaferGuard\samsung-waferguard\.venv\Lib\site-packages\torch\autograd\graph.py", line 1113, in _engine_run_backward
+    return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        t_outputs, *args, **kwargs
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )  # Calls into the C++ engine to run the backward pass
+    ^
+RuntimeError: [enforce fail at alloc_cpu.cpp:117] data. DefaultCPUAllocator: not enough memory: you tried to allocate 33554432 bytes.
+attempt 2 failed
+== experiments attempt 3
+Traceback (most recent call last):
+  File "<frozen runpy>", line 203, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "E:\INTERNMO\Samsung WaferGuard\samsung-waferguard\waferguard\cli.py", line 132, in <module>
+    main()
+    ~~~~^^
+  File "E:\INTERNMO\Samsung WaferGuard\samsung-waferguard\waferguard\cli.py", line 126, in main
+    result = COMMANDS[args.command](Settings(), args)
+  File "E:\INTERNMO\Samsung WaferGuard\samsung-waferguard\waferguard\cli.py", line 56, in cmd_experiments
+    return run_experiments(settings)
+  File "E:\INTERNMO\Samsung WaferGuard\samsung-waferguard\waferguard\evaluation\experiments.py", line 76, in run_experiments
+    model, _, train_split, val_split = train(settings, config, verbose=False)
+                                       ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\INTERNMO\Samsung WaferGuard\samsung-waferguard\waferguard\models\trainer.py", line 188, in train
+    out = model(x, torch.from_numpy(train_split.sensors[items]))
+  File "E:\INTERNMO\Samsung WaferGuard\samsung-waferguard\.venv\Lib\site-packages\torch\nn\modules\module.py", line 1788, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "E:\INTERNMO\Samsung WaferGuard\samsung-waferguard\.venv\Lib\site-packages\torch\nn\modules\module.py", line 1799, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "E:\INTERNMO\Samsung WaferGuard\samsung-waferguard\waferguard\models\network.py", line 67, in forward
+    recon=torch.sigmoid(self.decoder(features)),
+                        ~~~~~~~~~~~~^^^^^^^^^^
+  File "E:\INTERNMO\Samsung WaferGuard\samsung-waferguard\.venv\Lib\site-packages\torch\nn\modules\module.py", line 1788, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "E:\INTERNMO\Samsung WaferGuard\samsung-waferguard\.venv\Lib\site-packages\torch\nn\modules\module.py", line 1799, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "E:\INTERNMO\Samsung WaferGuard\samsung-waferguard\.venv\Lib\site-packages\torch\nn\modules\container.py", line 259, in forward
+    input = module(input)
+  File "E:\INTERNMO\Samsung WaferGuard\samsung-waferguard\.venv\Lib\site-packages\torch\nn\modules\module.py", line 1788, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "E:\INTERNMO\Samsung WaferGuard\samsung-waferguard\.venv\Lib\site-packages\torch\nn\modules\module.py", line 1799, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "E:\INTERNMO\Samsung WaferGuard\samsung-waferguard\.venv\Lib\site-packages\torch\nn\modules\activation.py", line 143, in forward
+    return F.relu(input, inplace=self.inplace)
+           ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\INTERNMO\Samsung WaferGuard\samsung-waferguard\.venv\Lib\site-packages\torch\nn\functional.py", line 1824, in relu
+    result = torch.relu(input)
+RuntimeError: [enforce fail at alloc_cpu.cpp:117] data. DefaultCPUAllocator: not enough memory: you tried to allocate 16777216 bytes.
+attempt 3 failed
+== experiments attempt 4
+Traceback (most recent call last):
+  File "<frozen runpy>", line 203, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "E:\INTERNMO\Samsung WaferGuard\samsung-waferguard\waferguard\cli.py", line 132, in <module>
+    main()
+    ~~~~^^
+  File "E:\INTERNMO\Samsung WaferGuard\samsung-waferguard\waferguard\cli.py", line 126, in main
+    result = COMMANDS[args.command](Settings(), args)
+  File "E:\INTERNMO\Samsung WaferGuard\samsung-waferguard\waferguard\cli.py", line 56, in cmd_experiments
+    return run_experiments(settings)
+  File "E:\INTERNMO\Samsung WaferGuard\samsung-waferguard\waferguard\evaluation\experiments.py", line 76, in run_experiments
+    model, _, train_split, val_split = train(settings, config, verbose=False)
+                                       ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\INTERNMO\Samsung WaferGuard\samsung-waferguard\waferguard\models\trainer.py", line 196, in train
+    loss.backward()
+    ~~~~~~~~~~~~~^^
+  File "E:\INTERNMO\Samsung WaferGuard\samsung-waferguard\.venv\Lib\site-packages\torch\_tensor.py", line 647, in backward
+    torch.autograd.backward(
+    ~~~~~~~~~~~~~~~~~~~~~~~^
+        self,
+        ^^^^^
+    ...<4 lines>...
+        disallow_implicit_grad_accumulation=disallow_implicit_grad_accumulation,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "E:\INTERNMO\Samsung WaferGuard\samsung-waferguard\.venv\Lib\site-packages\torch\autograd\__init__.py", line 406, in backward
+    _engine_run_backward(
+    ~~~~~~~~~~~~~~~~~~~~^
+        tensors,
+        ^^^^^^^^
+    ...<6 lines>...
+        disallow_implicit_grad_accumulation=disallow_implicit_grad_accumulation,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "E:\INTERNMO\Samsung WaferGuard\samsung-waferguard\.venv\Lib\site-packages\torch\autograd\graph.py", line 1113, in _engine_run_backward
+    return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        t_outputs, *args, **kwargs
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )  # Calls into the C++ engine to run the backward pass
+    ^
+RuntimeError: [enforce fail at alloc_cpu.cpp:117] data. DefaultCPUAllocator: not enough memory: you tried to allocate 33554432 bytes.
+attempt 4 failed
+== perf
+OpenBLAS error: Memory allocation still failed after 10 retries, giving up.
+perf exit 1

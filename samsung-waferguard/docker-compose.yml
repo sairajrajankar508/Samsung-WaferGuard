@@ -1,0 +1,13 @@
+# Build the data and model on the host first (make data features train index).
+services:
+  waferguard:
+    build: .
+    ports: ["127.0.0.1:8000:8000"]
+    environment:
+      WG_APPROVAL_SECRET: ${WG_APPROVAL_SECRET:-}
+      WG_LLM_PROVIDER: ${WG_LLM_PROVIDER:-rule}
+      WG_LLM_API_KEY: ${WG_LLM_API_KEY:-}
+      WG_LLM_MODEL: ${WG_LLM_MODEL:-}
+    volumes:
+      - ./data:/app/data
+      - ./artifacts:/app/artifacts
